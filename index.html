@@ -1913,7 +1913,7 @@ hr.divider {
  document.querySelectorAll('[data-path]').forEach(b=>b.addEventListener('click',()=>{choose('[data-path]','path',b);document.getElementById('llPathNext').disabled=false;}));
  document.querySelectorAll('[data-theme]').forEach(b=>b.addEventListener('click',()=>{choose('[data-theme]','theme',b);document.getElementById('llThemeNext').disabled=false;}));
  document.querySelectorAll('[data-sound]').forEach(b=>b.addEventListener('click',()=>{choose('[data-sound]','sound',b);document.getElementById('llFinish').disabled=false;}));
- document.getElementById('llFinish').addEventListener('click',()=>{document.getElementById('llSummary').innerHTML='<p><b>Today you feel:</b> '+state.mood+'</p><p><b>Wellness path:</b> '+state.path+'</p><p><b>Sensory theme:</b> '+state.theme+'</p><p><b>Scent:</b> '+(state.theme==='Sunrise'?'Lemon and eucalyptus':'Lavender and sandalwood)+'</p><p><b>Sound preference:</b> '+state.sound+'</p>';show(5);});
+ document.getElementById('llFinish').addEventListener('click',()=>{document.getElementById('llSummary').innerHTML='<p><b>Today you feel:</b> '+state.mood+'</p><p><b>Wellness path:</b> '+state.path+'</p><p><b>Sensory theme:</b> '+state.theme+'</p><p><b>Scent:</b> '+(state.theme==='Sunrise'?'Lemon and eucalyptus':'Lavender and sandalwood')+'</p><p><b>Sound preference:</b> '+state.sound+'</p>';show(5);});
 })();
 </script>
 
