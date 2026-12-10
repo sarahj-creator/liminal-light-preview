@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-
 <html lang="en">
+
 <head>
 <!-- Google Analytics is loaded only after the visitor gives analytics consent.
      Consent is managed by the cookie banner at the bottom of this page. -->
@@ -21,16 +21,19 @@
     loadAnalytics();
   }
 </script>
-<meta charset="utf-8"/>
-<meta content="default-src 'self' https:; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com; object-src 'none'; base-uri 'self'; form-action 'self';" http-equiv="Content-Security-Policy"/>
-<meta content="nosniff" http-equiv="X-Content-Type-Options"/>
-<meta content="strict-origin-when-cross-origin" name="referrer"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="Explore Liminal Light Wellness through how you feel. Discover restorative sleep, hormonal wellbeing and active recovery massage in Barbados." name="description"/>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Liminal Light — massage and wellness in Barbados. A private home studio in St James, with mobile visits island-wide. Swedish relaxation and deep tissue massage.">
+
 <!-- Pinterest website verification -->
-<meta content="f74ef28a9cd09589621b8d69c5915d5f" name="p:domain_verify">
-<title>Liminal Light Wellness | Begin With How You Feel</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&amp;family=Jost:wght@200;300;400&amp;display=swap" rel="stylesheet"/>
+<meta name="p:domain_verify" content="f74ef28a9cd09589621b8d69c5915d5f"/>
+<title>Liminal Light | Home Studio &amp; Mobile Massage, St James, Barbados</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+
 <style>
 
 *,
@@ -1757,919 +1760,1208 @@ hr.divider {
 @media (max-width: 600px) {
   .section-figure.is-wide img { aspect-ratio: 3 / 2; }
 }
-
-/* MOOD-LED DISCOVERY */
-.mood-discovery {
-  position: relative;
-  overflow: hidden;
-  padding: 8rem 2rem 8.5rem;
-  background: radial-gradient(ellipse at 50% 0%, rgba(106,74,51,.28), transparent 55%), #211711;
-  border-top: 1px solid rgba(212,168,67,.16);
-  border-bottom: 1px solid rgba(212,168,67,.16);
-}
-.mood-inner { position: relative; z-index: 1; max-width: 1040px; margin: 0 auto; text-align: center; }
-.mood-intro { max-width: 650px; margin: 1.4rem auto 2.4rem; color: var(--stone); font-size: .98rem; line-height: 1.9; }
-.mood-options { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; max-width: 790px; margin: 0 auto; }
-.mood-option {
-  --mood-glow: rgba(212,168,67,.2);
-  appearance: none; position: relative; isolation: isolate; overflow: hidden;
-  min-height: 128px; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end;
-  gap: .35rem; padding: 1.15rem 1.25rem; text-align: left;
-  border: 1px solid rgba(221,209,194,.22); border-radius: 3px;
-  background: linear-gradient(145deg,rgba(245,238,230,.09),rgba(245,238,230,.018) 65%), radial-gradient(circle at 85% 12%,var(--mood-glow),transparent 48%);
-  color: var(--warm-white); font-family: 'Jost',sans-serif; cursor: pointer;
-  transition: transform .35s ease,border-color .35s ease,background .35s ease,box-shadow .35s ease;
-}
-.mood-option::before { content: ''; position: absolute; z-index: -1; width: 94px; height: 94px; right: -17px; top: -27px; border-radius: 50%; border: 1px solid rgba(245,238,230,.23); background: radial-gradient(circle at 35% 35%,rgba(245,238,230,.2),var(--mood-glow) 52%,transparent 72%); transition: transform .45s ease,opacity .35s ease; }
-.mood-option::after { content: ''; position: absolute; right: 1.2rem; top: 1rem; width: 27px; height: 27px; border: 1px solid rgba(245,238,230,.3); border-radius: 50%; opacity: .75; transition: transform .35s ease,border-color .35s ease; }
-.mood-option:hover { transform: translateY(-6px); border-color: rgba(232,196,104,.7); box-shadow: 0 15px 34px rgba(0,0,0,.2); }
-.mood-option:hover::before { transform: scale(1.22); }
-.mood-option[aria-pressed="true"] { border-color: var(--light-gold); background: linear-gradient(145deg,rgba(212,168,67,.24),rgba(245,238,230,.06)),radial-gradient(circle at 85% 12%,var(--mood-glow),transparent 55%); box-shadow: inset 0 0 0 1px rgba(232,196,104,.18),0 12px 30px rgba(0,0,0,.18); }
-.mood-option[aria-pressed="true"]::after { background: var(--light-gold); border-color: var(--light-gold); box-shadow: 0 0 18px rgba(232,196,104,.55); }
-.mood-word { font: 400 1.55rem 'Cormorant Garamond',serif; letter-spacing: .015em; }
-.mood-note { color: rgba(221,209,194,.72); font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; }
-.mood-option[data-mood="tired"] { --mood-glow: rgba(203,157,91,.24); }
-.mood-option[data-mood="exhausted"] { --mood-glow: rgba(130,100,78,.34); }
-.mood-option[data-mood="overwhelmed"] { --mood-glow: rgba(151,130,105,.3); }
-.mood-option[data-mood="restless"] { --mood-glow: rgba(179,150,105,.28); }
-.mood-option[data-mood="tense"] { --mood-glow: rgba(113,128,103,.28); }
-.mood-option[data-mood="sore"] { --mood-glow: rgba(180,112,76,.28); }
-.mood-hint { color: rgba(221,209,194,.68); font-size: .72rem; letter-spacing: .08em; margin: 1.25rem 0 0; }
-.mood-results { max-width: 900px; margin: 2.8rem auto 0; text-align: left; }
-.mood-result-placeholder { text-align: center; color: rgba(221,209,194,.65); font-family: 'Cormorant Garamond',serif; font-size: 1.35rem; font-style: italic; }
-.mood-results-heading { text-align: center; color: var(--light-gold); font-size: .68rem; letter-spacing: .22em; text-transform: uppercase; margin-bottom: 1.2rem; }
-.mood-result-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; }
-.mood-result-card { padding: 1.5rem; background: rgba(245,238,230,.055); border: 1px solid rgba(221,209,194,.17); min-height: 190px; display: flex; flex-direction: column; }
-.mood-result-card p { color: var(--stone); font-size: .82rem; line-height: 1.75; margin: .65rem 0 1.2rem; }
-.mood-result-card h3 { font: 400 1.55rem 'Cormorant Garamond',serif; color: var(--warm-white); }
-.mood-result-card a { color: var(--light-gold); text-decoration: none; text-transform: uppercase; font-size: .65rem; letter-spacing: .16em; margin-top: auto; }
-.mood-result-card a:hover { color: var(--warm-white); }
-.mood-disclaimer { text-align: center; max-width: 720px; margin: 1.2rem auto 0; color: rgba(221,209,194,.55); font-size: .68rem; line-height: 1.7; }
-@media (max-width: 700px) {
- .mood-discovery { padding: 6rem 1.25rem; }
- .mood-options { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .7rem; }
- .mood-option { min-height: 112px; padding: .95rem; }
- .mood-word { font-size: 1.35rem; }
- .mood-result-grid { grid-template-columns: 1fr; }
- .mood-result-card { min-height: 0; }
-}
 </style>
-</meta></head>
+</head>
+
 <body>
+
 <!-- NAV -->
+
 <nav class="nav">
-<a class="nav-brand" href="#top"><!-- Swap for <img src="logo.png" alt="Liminal Light" style="height:28px;"> once your logo file is ready -->Liminal Light</a>
-<ul class="nav-links" id="navLinks">
-<li><a href="#therapist-section">About</a></li>
-<li><a href="#mood-discovery">Explore Moods</a></li>
-<li><a href="#services">Treatments</a></li>
-<li><a href="/lounge/">Lounge</a></li>
-<li><a href="#booking">Book</a></li>
-<li><a href="#closing">Contact</a></li>
-</ul>
-<a class="nav-call" href="tel:+12462590091">1 246 259 0091</a>
-<button aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" class="nav-burger" id="navBurger" type="button">
-<span></span>
-<span></span>
-<span></span>
-</button>
+  <a href="#top" class="nav-brand"><!-- Swap for <img src="logo.png" alt="Liminal Light" style="height:28px;"> once your logo file is ready -->Liminal Light</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#therapist">About</a></li>
+    <li><a href="#motivations">Who It's For</a></li>
+    <li><a href="#services">Treatments</a></li>
+    <li><a href="/lounge/">Lounge</a></li>
+    <li><a href="#booking">Book</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="tel:+12462590091" class="nav-call">1 246 259 0091</a>
+  <button type="button" class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
 </nav>
+
+<style id="ll-journey-styles">
+/* Liminal Light guided experience: preserves the original site's visual identity. */
+.opening{display:none!important}
+.ll-journey{position:relative;isolation:isolate;overflow:hidden;min-height:760px;padding:105px 24px 90px;background:radial-gradient(ellipse at 50% 35%,rgba(106,74,51,.30),transparent 54%),linear-gradient(145deg,#1A120D,#241812 58%,#1A120D);color:#F5EEE6;text-align:center}
+.ll-journey:before,.ll-journey:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(212,168,67,.13);border-radius:50%;width:520px;height:520px;left:50%;top:48%;transform:translate(-50%,-50%);pointer-events:none}
+.ll-journey:after{width:690px;height:690px;border-color:rgba(212,168,67,.07)}
+.ll-j-inner{max-width:1050px;margin:0 auto;position:relative;z-index:1}
+.ll-eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#D4A843;margin:0 0 22px}
+.ll-j-title{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:clamp(48px,8vw,88px);line-height:.98;letter-spacing:-.025em;margin:0 auto 22px;color:#F5EEE6}
+.ll-j-title em{color:#D4A843;font-weight:400}
+.ll-j-copy{max-width:590px;margin:0 auto 34px;color:#DDD1C2;font-size:16px;line-height:1.8}
+.ll-j-button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 25px;border:1px solid #D4A843;border-radius:2px;background:#D4A843;color:#1A120D;text-decoration:none;font-size:11px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:.25s}
+.ll-j-button:hover{background:#E8C468;border-color:#E8C468;transform:translateY(-2px)}
+.ll-j-button.ghost{background:transparent;color:#F5EEE6;border-color:rgba(221,209,194,.45)}
+.ll-j-button.ghost:hover{border-color:#D4A843;color:#E8C468}
+.ll-j-screen{display:none;animation:llFade .45s ease both}.ll-j-screen.active{display:block}
+@keyframes llFade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.ll-j-question{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(38px,5vw,58px);font-weight:400;line-height:1.05;margin:0 0 12px}
+.ll-j-sub{color:#CBBBAA;margin:0 auto 35px;max-width:560px;line-height:1.7}
+.ll-j-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px;margin:34px auto;max-width:950px}
+.ll-j-grid.paths{grid-template-columns:repeat(3,minmax(0,1fr));max-width:900px}
+.ll-j-choice{position:relative;min-height:145px;padding:23px 13px;border:1px solid rgba(221,209,194,.22);background:linear-gradient(145deg,rgba(106,74,51,.25),rgba(36,24,18,.72));color:#F5EEE6;cursor:pointer;text-align:center;transition:.25s;overflow:hidden}
+.ll-j-choice:before{content:"";position:absolute;inset:auto -30% -65% -30%;height:120px;background:radial-gradient(ellipse,rgba(212,168,67,.22),transparent 70%);opacity:0;transition:.25s}
+.ll-j-choice:hover,.ll-j-choice.selected{border-color:#D4A843;transform:translateY(-5px);box-shadow:0 12px 34px rgba(0,0,0,.2)}
+.ll-j-choice:hover:before,.ll-j-choice.selected:before{opacity:1}
+.ll-j-choice strong{display:block;position:relative;font-family:'Cormorant Garamond',Georgia,serif;font-size:27px;font-weight:400;margin-bottom:8px}
+.ll-j-choice span{position:relative;display:block;color:#CBBBAA;font-size:12px;line-height:1.5}
+.ll-j-choice .ll-symbol{font-size:25px;color:#D4A843;margin-bottom:10px;display:block}
+.ll-j-grid.paths .ll-j-choice{min-height:190px;padding:26px 20px}
+.ll-j-grid.paths strong{font-size:30px}
+.ll-j-recommend{max-width:760px;margin:0 auto 24px;padding:17px 22px;border-left:2px solid #D4A843;background:rgba(106,74,51,.18);color:#DDD1C2;text-align:left;line-height:1.65}
+.ll-j-theme-wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:820px;margin:35px auto}
+.ll-j-theme{min-height:250px;display:flex;flex-direction:column;justify-content:flex-end;text-align:left;padding:28px;border:1px solid rgba(221,209,194,.24);position:relative;overflow:hidden;cursor:pointer;color:#F5EEE6;background:linear-gradient(160deg,rgba(212,168,67,.18),rgba(26,18,13,.92)),radial-gradient(circle at 70% 15%,#A76F35,#241812 65%);transition:.25s}
+.ll-j-theme.sunset{background:linear-gradient(160deg,rgba(97,69,88,.28),rgba(26,18,13,.92)),radial-gradient(circle at 70% 15%,#87606B,#241812 65%)}
+.ll-j-theme:hover,.ll-j-theme.selected{border-color:#D4A843;transform:translateY(-4px)}
+.ll-j-theme small{letter-spacing:.2em;text-transform:uppercase;color:#E8C468;font-size:10px;margin-bottom:10px}
+.ll-j-theme strong{font:400 42px 'Cormorant Garamond',Georgia,serif}
+.ll-j-theme span{color:#DDD1C2;font-size:13px;line-height:1.6;margin-top:7px}
+.ll-j-sounds{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:900px;margin:35px auto}
+.ll-j-sound{padding:25px 18px;min-height:175px;border:1px solid rgba(221,209,194,.22);background:rgba(36,24,18,.72);color:#F5EEE6;cursor:pointer;transition:.25s}
+.ll-j-sound:hover,.ll-j-sound.selected{border-color:#D4A843;background:rgba(106,74,51,.3);transform:translateY(-4px)}
+.ll-j-sound strong{font:400 26px 'Cormorant Garamond',Georgia,serif;display:block;margin:10px 0}
+.ll-j-sound span{font-size:12px;line-height:1.6;color:#CBBBAA;display:block}
+.ll-j-actions{display:flex;justify-content:center;align-items:center;gap:13px;flex-wrap:wrap;margin-top:34px}
+.ll-j-back{border:0;background:none;color:#CBBBAA;letter-spacing:.12em;text-transform:uppercase;font-size:10px;cursor:pointer;padding:14px}
+.ll-j-progress{display:flex;justify-content:center;gap:7px;margin:0 0 42px}
+.ll-j-progress i{display:block;width:24px;height:2px;background:rgba(221,209,194,.25)}.ll-j-progress i.on{background:#D4A843}
+.ll-j-summary{max-width:700px;margin:30px auto;padding:28px;border:1px solid rgba(212,168,67,.35);background:rgba(36,24,18,.72);text-align:left}
+.ll-j-summary p{color:#DDD1C2;line-height:1.7;margin:8px 0}.ll-j-summary b{color:#E8C468;font-weight:500}
+@media(max-width:760px){.ll-journey{padding:80px 18px 70px;min-height:690px}.ll-j-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ll-j-grid.paths{grid-template-columns:1fr}.ll-j-choice{min-height:125px}.ll-j-grid.paths .ll-j-choice{min-height:130px}.ll-j-theme-wrap,.ll-j-sounds{grid-template-columns:1fr}.ll-j-theme{min-height:190px}.ll-j-sound{min-height:130px}}
+@media(prefers-reduced-motion:reduce){.ll-j-screen,.ll-j-choice,.ll-j-theme,.ll-j-sound{animation:none;transition:none}}
+</style>
+<section class="ll-journey" id="llJourney">
+ <div class="ll-j-inner">
+  <div class="ll-j-screen active" data-screen="0">
+   <p class="ll-eyebrow">Massage · Wellness · Barbados</p>
+   <h1 class="ll-j-title">Liminal <em>Light</em></h1>
+   <p class="ll-j-copy">A space to pause, reconnect and find your way back to yourself. Begin with how you feel, and discover a wellness experience shaped around what you need.</p>
+   <button class="ll-j-button" type="button" data-next="1">Begin your journey&nbsp; ↗</button>
+  </div>
+  <div class="ll-j-screen" data-screen="1">
+   <div class="ll-j-progress"><i class="on"></i><i></i><i></i><i></i></div>
+   <p class="ll-eyebrow">Start with yourself</p><h2 class="ll-j-question">How are you feeling <em>today?</em></h2>
+   <p class="ll-j-sub">Choose the feeling that comes closest. There is no right or wrong answer.</p>
+   <div class="ll-j-grid" id="llMoods">
+    <button class="ll-j-choice" data-mood="Tired"><span class="ll-symbol">☾</span><strong>Tired</strong><span>Running low on energy</span></button>
+    <button class="ll-j-choice" data-mood="Overwhelmed"><span class="ll-symbol">〰</span><strong>Overwhelmed</strong><span>Too much on your mind</span></button>
+    <button class="ll-j-choice" data-mood="Tense"><span class="ll-symbol">⌁</span><strong>Tense</strong><span>Holding on to tightness</span></button>
+    <button class="ll-j-choice" data-mood="Sore"><span class="ll-symbol">◌</span><strong>Sore</strong><span>Body needs recovery</span></button>
+    <button class="ll-j-choice" data-mood="Restless"><span class="ll-symbol">✧</span><strong>Restless</strong><span>Finding it hard to settle</span></button>
+   </div>
+   <div class="ll-j-actions"><button class="ll-j-back" data-back="0">Back</button><button class="ll-j-button" id="llMoodNext" disabled data-next="2">See my wellness paths&nbsp; ↗</button></div>
+  </div>
+  <div class="ll-j-screen" data-screen="2">
+   <div class="ll-j-progress"><i class="on"></i><i class="on"></i><i></i><i></i></div>
+   <p class="ll-eyebrow">Your wellbeing, your way</p><h2 class="ll-j-question">A path towards <em>restoration.</em></h2>
+   <p class="ll-j-sub" id="llPathIntro">Explore the areas of wellbeing that may support how you are feeling.</p>
+   <div class="ll-j-recommend" id="llMoodRecommendation">Choose a pathway to explore.</div>
+   <div class="ll-j-grid paths">
+    <button class="ll-j-choice" data-path="Restorative Sleep"><span class="ll-symbol">☾</span><strong>Restorative Sleep</strong><span>Unwind, rest and create space for deeper recovery.</span></button>
+    <button class="ll-j-choice" data-path="Hormonal Wellbeing"><span class="ll-symbol">✺</span><strong>Hormonal Wellbeing</strong><span>Supportive care through changing needs and rhythms.</span></button>
+    <button class="ll-j-choice" data-path="Active Recovery"><span class="ll-symbol">⌁</span><strong>Active Recovery</strong><span>Ease muscular tension and support post-training recovery.</span></button>
+   </div>
+   <div class="ll-j-actions"><button class="ll-j-back" data-back="1">Back</button><button class="ll-j-button" id="llPathNext" disabled data-next="3">Continue&nbsp; ↗</button></div>
+  </div>
+  <div class="ll-j-screen" data-screen="3">
+   <div class="ll-j-progress"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+   <p class="ll-eyebrow">Set the atmosphere</p><h2 class="ll-j-question">Choose your <em>moment.</em></h2>
+   <p class="ll-j-sub">Two sensory moods to shape the feeling of your experience.</p>
+   <div class="ll-j-theme-wrap">
+    <button class="ll-j-theme sunrise" data-theme="Sunrise"><small>Fresh · Uplifting · Daytime</small><strong>Sunrise</strong><span>Lemon and eucalyptus. A bright, refreshing atmosphere to awaken the senses.</span></button>
+    <button class="ll-j-theme sunset" data-theme="Sunset"><small>Soft · Calming · Evening</small><strong>Sunset</strong><span>Lavender and sandalwood. A gentler atmosphere for slowing down and unwinding.</span></button>
+   </div>
+   <div class="ll-j-actions"><button class="ll-j-back" data-back="2">Back</button><button class="ll-j-button" id="llThemeNext" disabled data-next="4">Choose your sound&nbsp; ↗</button></div>
+  </div>
+  <div class="ll-j-screen" data-screen="4">
+   <div class="ll-j-progress"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+   <p class="ll-eyebrow">Listen to what you need</p><h2 class="ll-j-question">What would you like to <em>hear?</em></h2>
+   <p class="ll-j-sub">Choose the sound that helps you feel most comfortable. Your selection is a preference, not an audio track playing on this preview.</p>
+   <div class="ll-j-sounds">
+    <button class="ll-j-sound" data-sound="Nature sounds"><span class="ll-symbol">♧</span><strong>Nature sounds</strong><span>Rainfall, ocean waves, birdsong, forest and rainforest ambience.</span></button>
+    <button class="ll-j-sound" data-sound="Guided meditation"><span class="ll-symbol">◉</span><strong>Guided meditation</strong><span>Gentle spoken guidance for breathing, mindfulness and relaxation.</span></button>
+    <button class="ll-j-sound" data-sound="Relaxation music"><span class="ll-symbol">♫</span><strong>Relaxation music</strong><span>Instrumental music, ambient soundscapes and calming melodies.</span></button>
+   </div>
+   <div class="ll-j-actions"><button class="ll-j-back" data-back="3">Back</button><button class="ll-j-button" id="llFinish" disabled>View my experience&nbsp; ↗</button></div>
+  </div>
+  <div class="ll-j-screen" data-screen="5">
+   <p class="ll-eyebrow">Your Liminal Light experience</p><h2 class="ll-j-question">A moment, shaped <em>around you.</em></h2>
+   <p class="ll-j-sub">Here is the experience you have chosen. Your selections can guide the conversation before your treatment.</p>
+   <div class="ll-j-summary" id="llSummary"></div>
+   <div class="ll-j-actions"><button class="ll-j-back" data-back="4">Change selections</button><a class="ll-j-button" href="#services">Explore treatments&nbsp; ↗</a></div>
+  </div>
+ </div>
+</section>
+<script id="ll-journey-script">
+(()=>{
+ const screens=[...document.querySelectorAll('.ll-j-screen')];
+ const state={mood:'',path:'',theme:'',sound:''};
+ const show=n=>{screens.forEach((s,i)=>s.classList.toggle('active',i===n));document.getElementById('llJourney').scrollIntoView({behavior:'smooth',block:'start'});};
+ document.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',()=>show(Number(b.dataset.next))));
+ document.querySelectorAll('[data-back]').forEach(b=>b.addEventListener('click',()=>show(Number(b.dataset.back))));
+ function choose(selector,key,button){document.querySelectorAll(selector).forEach(x=>x.classList.toggle('selected',x===button));state[key]=button.dataset[key];}
+ document.querySelectorAll('[data-mood]').forEach(b=>b.addEventListener('click',()=>{choose('[data-mood]','mood',b);document.getElementById('llMoodNext').disabled=false;}));
+ const pathMap={Tired:['Restorative Sleep','Active Recovery'],'Overwhelmed':['Restorative Sleep','Hormonal Wellbeing'],'Tense':['Active Recovery','Restorative Sleep'],'Sore':['Active Recovery'],'Restless':['Restorative Sleep','Hormonal Wellbeing']};
+ document.getElementById('llMoodNext').addEventListener('click',()=>{const paths=pathMap[state.mood]||[];document.getElementById('llPathIntro').textContent='Based on feeling '+state.mood.toLowerCase()+', you may wish to explore these areas. You can choose another path too.';document.getElementById('llMoodRecommendation').innerHTML='<b>Suggested starting points:</b> '+paths.join(' · ')+'. These are gentle suggestions, not a diagnosis.';document.querySelectorAll('[data-path]').forEach(x=>{x.classList.remove('selected');x.style.borderColor=paths.includes(x.dataset.path)?'rgba(212,168,67,.7)':'';});state.path='';document.getElementById('llPathNext').disabled=true;});
+ document.querySelectorAll('[data-path]').forEach(b=>b.addEventListener('click',()=>{choose('[data-path]','path',b);document.getElementById('llPathNext').disabled=false;}));
+ document.querySelectorAll('[data-theme]').forEach(b=>b.addEventListener('click',()=>{choose('[data-theme]','theme',b);document.getElementById('llThemeNext').disabled=false;}));
+ document.querySelectorAll('[data-sound]').forEach(b=>b.addEventListener('click',()=>{choose('[data-sound]','sound',b);document.getElementById('llFinish').disabled=false;}));
+ document.getElementById('llFinish').addEventListener('click',()=>{document.getElementById('llSummary').innerHTML='<p><b>Today you feel:</b> '+state.mood+'</p><p><b>Wellness path:</b> '+state.path+'</p><p><b>Sensory theme:</b> '+state.theme+'</p><p><b>Scent:</b> '+(state.theme==='Sunrise'?'Lemon and eucalyptus':'Lavender and sandalwood)+'</p><p><b>Sound preference:</b> '+state.sound+'</p>';show(5);});
+})();
+</script>
+
 <!-- OPENING -->
+
 <section class="opening" id="top">
-<!-- CINEMATIC OIL BOWL HERO IMAGE -->
-<div aria-hidden="true" class="hero-image"></div>
-<div class="glow glow-amber" style="top:30%; left:40%;"></div>
-<div class="opening-text">
-<p class="welcome-line">Welcome to</p>
-<h1 class="brand-name">
+
+  <!-- CINEMATIC OIL BOWL HERO IMAGE -->
+  <div class="hero-image" aria-hidden="true"></div>
+
+  <div class="glow glow-amber" style="top:30%; left:40%;"></div>
+
+  <div class="opening-text">
+    <p class="welcome-line">Welcome to</p>
+
+    <h1 class="brand-name">
       Liminal Light
     </h1>
-<p class="opening-sub">
+
+    <p class="opening-sub">
       Home Studio &amp; Mobile Massage | Barbados
     </p>
-<p class="opening-mission">
+
+    <p class="opening-mission">
       Massage shaped around what your body needs: better sleep, steadiness through hormonal change, and recovery from training.
     </p>
-<div class="opening-cta">
-<button class="enter-button filled journey-next" type="button" data-go="mood-page">Begin your journey <span aria-hidden="true">→</span></button>
-</div>
-</div>
+
+    <div class="opening-cta">
+      <a href="#booking" class="enter-button filled">Request a Treatment</a>
+      <a href="#services" class="enter-button">View Pricing</a>
+    </div>
+  </div>
+
 </section>
+
 <!-- TESTIMONIALS -->
+
 <section class="testimonials" id="testimonials">
-<div class="section-inner" style="max-width:980px;">
-<div class="section-label fade-up">
+
+  <div class="section-inner" style="max-width:980px;">
+
+    <div class="section-label fade-up">
       Client Words
     </div>
-<h2 class="section-heading fade-up">
-      In their<br/>
+
+    <h2 class="section-heading fade-up">
+      In their<br>
       own <em>words.</em>
-</h2>
-<div class="testimonial-grid fade-up">
-<div class="testimonial-card">
-<p class="testimonial-quote">
+    </h2>
+
+    <div class="testimonial-grid fade-up">
+
+      <div class="testimonial-card">
+        <p class="testimonial-quote">
           "I thoroughly enjoyed my massage. From your professionalism to your ability to release the pressure in my body (especially my legs). It left me feeling re-energised and like a new person. I am looking forward to our next session!"
         </p>
-<p class="testimonial-attribution">— J.W.</p>
-</div>
-<div class="testimonial-card">
-<p class="testimonial-quote">
+        <p class="testimonial-attribution">— J.W.</p>
+      </div>
+
+      <div class="testimonial-card">
+        <p class="testimonial-quote">
           "My Swedish massage was incredibly relaxing and soothing. Sarah was professional, attentive, and created a calm atmosphere. I left feeling refreshed, relaxed, and completely rejuvenated."
         </p>
-<p class="testimonial-attribution">— J.D.</p>
-</div>
-</div>
-</div>
+        <p class="testimonial-attribution">— J.D.</p>
+      </div>
+
+    </div>
+
+  </div>
+
 </section>
+
 <!-- IMAGE BREAK (stock placeholder — replace with own photo) -->
 <div class="image-break">
-<img alt="Soft ripples on dark water catching warm evening light" loading="lazy" src="https://images.unsplash.com/photo-1463134836706-8bcc60f7d78b?auto=format&amp;fit=crop&amp;w=2000&amp;q=70"/>
-<p class="image-break-line fade-up">Breathe out.</p>
+  <img src="https://images.unsplash.com/photo-1463134836706-8bcc60f7d78b?auto=format&fit=crop&w=2000&q=70" alt="Soft ripples on dark water catching warm evening light" loading="lazy">
+  <p class="image-break-line fade-up">Breathe out.</p>
 </div>
+
 <!-- HOW YOU'LL FEEL -->
-<section aria-labelledby="mood-title" class="mood-discovery" id="mood-discovery">
-<div aria-hidden="true" class="glow glow-amber" style="top:12%; left:48%; opacity:0.32;"></div>
-<div class="mood-inner">
-<div class="section-label fade-up">Begin with how you feel</div>
-<h2 class="section-heading fade-up" id="mood-title">How are you<br><em>feeling today?</em></br></h2>
-<p class="mood-intro fade-up">You don't need to know exactly what you need. Choose the words that feel closest to where you are right now, and explore the wellness paths that may support you.</p>
-<div aria-label="Choose how you are feeling" class="mood-options fade-up" role="group">
-<button aria-pressed="false" class="mood-option" data-mood="tired" type="button"><span class="mood-word">Tired</span><span class="mood-note">Running low</span></button>
-<button aria-pressed="false" class="mood-option" data-mood="exhausted" type="button"><span class="mood-word">Exhausted</span><span class="mood-note">Need to recharge</span></button>
-<button aria-pressed="false" class="mood-option" data-mood="overwhelmed" type="button"><span class="mood-word">Overwhelmed</span><span class="mood-note">Too much at once</span></button>
-<button aria-pressed="false" class="mood-option" data-mood="restless" type="button"><span class="mood-word">Restless</span><span class="mood-note">Finding it hard to settle</span></button>
-<button aria-pressed="false" class="mood-option" data-mood="tense" type="button"><span class="mood-word">Tense</span><span class="mood-note">Holding on to tension</span></button>
-<button aria-pressed="false" class="mood-option" data-mood="sore" type="button"><span class="mood-word">Sore</span><span class="mood-note">Body needs recovery</span></button>
-</div>
-<p class="mood-hint">Choose one or more words that feel closest to you.</p>
-<div aria-atomic="true" aria-live="polite" class="mood-results" id="moodResults">
-<p class="mood-result-placeholder">Your suggested wellness paths will appear here.</p>
-</div>
-<div class="journey-controls">
-<button class="journey-text-button journey-back" type="button" data-go="hero-page">← Previous</button>
-<button class="enter-button filled" id="show-paths" type="button" disabled>See my suggested paths <span aria-hidden="true">→</span></button>
-</div>
-</div>
+
+<section class="feeling-section">
+
+  <div class="glow glow-amber" style="top:20%; left:50%; opacity:0.4;"></div>
+
+  <div class="feeling-inner">
+
+    <h2 class="section-heading fade-up">
+      Restoration looks<br>
+      different for <em>everyone.</em>
+    </h2>
+
+    <p class="body-text fade-up">
+      Whether it's sleep that won't come, a body adjusting to hormonal change, or muscles pushed hard by training and the trail, every treatment begins in the same place: the space between what's wrong and what's next.
+    </p>
+
+    <p class="feeling-question fade-up">What do you need today?</p>
+
+    <p class="body-text fade-up">
+      From there, your session is shaped around you, helping your body release tension, your mind settle, and your nervous system shift from constant doing into genuine restoration.
+    </p>
+
+  </div>
+
 </section>
+
 <!-- INTRO -->
+
 <section class="intro-strip">
-<div class="glow glow-amber" style="top:20%; right:10%; opacity:0.6;"></div>
-<div class="intro-split">
-<div class="intro-col">
-<p class="intro-col-label">Home Studio</p>
-<p class="intro-fade-text">A private studio in St James, held quietly for you, for the days when leaving your own four walls is part of the reset.</p>
-</div>
-<div class="intro-divider"></div>
-<div class="intro-col">
-<p class="intro-col-label">Mobile</p>
-<p class="intro-fade-text">No clinic. No waiting room. Just skilled, attentive touch, brought into the comfort of your own space, wherever you are in Barbados.</p>
-</div>
-</div>
-<a class="enter-button" href="#philosophy">Learn More</a>
+
+  <div class="glow glow-amber" style="top:20%; right:10%; opacity:0.6;"></div>
+
+  <div class="intro-split">
+
+    <div class="intro-col">
+      <p class="intro-col-label">Home Studio</p>
+      <p class="intro-fade-text">A private studio in St James, held quietly for you, for the days when leaving your own four walls is part of the reset.</p>
+    </div>
+
+    <div class="intro-divider"></div>
+
+    <div class="intro-col">
+      <p class="intro-col-label">Mobile</p>
+      <p class="intro-fade-text">No clinic. No waiting room. Just skilled, attentive touch, brought into the comfort of your own space, wherever you are in Barbados.</p>
+    </div>
+
+  </div>
+
+  <a href="#philosophy" class="enter-button">Learn More</a>
+
 </section>
+
 <!-- PHILOSOPHY -->
+
 <section class="philosophy" id="philosophy">
-<div class="glow glow-amber" style="top:15%; right:5%; opacity:0.5;"></div>
-<div class="section-inner">
-<div class="section-label fade-up">
+
+  <div class="glow glow-amber" style="top:15%; right:5%; opacity:0.5;"></div>
+
+  <div class="section-inner">
+
+    <div class="section-label fade-up">
       I — Why Liminal Light Exists
     </div>
-<h2 class="section-heading fade-up">
-      Space to<br/>
+
+    <h2 class="section-heading fade-up">
+      Space to<br>
       transition <em>intentionally.</em>
-</h2>
-<!-- Stock placeholder — replace with own photo -->
-<figure class="section-figure fade-up">
-<img alt="Long-exposure view of a quiet beach, the water smoothed to mist" loading="lazy" src="https://images.unsplash.com/photo-1529420705456-5c7e04dd043d?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"/>
-</figure>
-<p class="body-text fade-up">
+    </h2>
+
+    <!-- Stock placeholder — replace with own photo -->
+    <figure class="section-figure fade-up">
+      <img src="https://images.unsplash.com/photo-1529420705456-5c7e04dd043d?auto=format&fit=crop&w=1400&q=70" alt="Long-exposure view of a quiet beach, the water smoothed to mist" loading="lazy">
+    </figure>
+
+    <p class="body-text fade-up">
       Modern life asks us to move constantly, from work to family, from responsibilities to endless notifications. Rarely are we given space to transition intentionally.
     </p>
-<p class="body-text fade-up">
+
+    <p class="body-text fade-up">
       Every treatment is a chance to slow down, reconnect with your body, and leave feeling more grounded than when you arrived.
     </p>
-<hr class="divider"/>
-<p class="body-text fade-up">
+
+    <hr class="divider">
+
+    <p class="body-text fade-up">
       The Home Studio offers distance: a private, dedicated room in St James, set apart from your inbox, your kitchen and your to-do list, for the days when a change of scene is as restorative as the massage itself.
     </p>
-<p class="body-text fade-up">
+
+    <p class="body-text fade-up">
       Mobile brings the treatment to you instead, for the days when it's easier to stay where you are.
     </p>
-<div class="tag-strip fade-up">
-<span class="tag">Home Studio</span>
-<span class="tag">Mobile</span>
-<span class="tag">Relaxation</span>
-<span class="tag">Deep Tissue</span>
-<span class="tag">Focused Sessions</span>
-<span class="tag">Studio Tasters</span>
-<span class="tag">Couples — Coming Soon</span>
-</div>
-<hr class="divider"/>
-<p class="body-text fade-up">
+
+    <div class="tag-strip fade-up">
+      <span class="tag">Home Studio</span>
+      <span class="tag">Mobile</span>
+      <span class="tag">Relaxation</span>
+      <span class="tag">Deep Tissue</span>
+      <span class="tag">Focused Sessions</span>
+      <span class="tag">Studio Tasters</span>
+      <span class="tag">Couples — Coming Soon</span>
+    </div>
+
+    <hr class="divider">
+
+    <p class="body-text fade-up">
       Home Studio in St James. Mobile visits island-wide.
     </p>
-</div>
+
+  </div>
+
 </section>
+
+
 <!-- MEET YOUR THERAPIST -->
 <section class="therapist-section" id="therapist">
-<div class="glow glow-amber" style="top:12%; left:6%; opacity:0.35;"></div>
-<div class="section-inner">
-<div class="section-label fade-up">
+  <div class="glow glow-amber" style="top:12%; left:6%; opacity:0.35;"></div>
+  <div class="section-inner">
+    <div class="section-label fade-up">
       Meet Your Therapist
     </div>
-<h2 class="section-heading fade-up">
-      The hands behind<br/>
-<em>Liminal Light.</em>
-</h2>
-<p class="therapist-intro fade-up">I'm Sarah, the person behind Liminal Light.</p>
-<div class="tag-strip fade-up" style="margin:0 0 2.5rem;">
-<span class="tag">City &amp; Guilds Level 3 Massage</span>
-<span class="tag">Advanced Deep Tissue Certified</span>
-</div>
-<!-- Stock placeholder — replace with own photo -->
-<figure class="section-figure fade-up">
-<img alt="Rolled towels laid out on a treatment bed" loading="lazy" src="https://images.unsplash.com/photo-1706795033855-eee02f726868?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"/>
-</figure>
-<p class="body-text fade-up">
+
+    <h2 class="section-heading fade-up">
+      The hands behind<br>
+      <em>Liminal Light.</em>
+    </h2>
+
+    <p class="therapist-intro fade-up">I'm Sarah, the person behind Liminal Light.</p>
+
+    <div class="tag-strip fade-up" style="margin:0 0 2.5rem;">
+      <span class="tag">City &amp; Guilds Level 3 Massage</span>
+      <span class="tag">Advanced Deep Tissue Certified</span>
+    </div>
+
+    <!-- Stock placeholder — replace with own photo -->
+    <figure class="section-figure fade-up">
+      <img src="https://images.unsplash.com/photo-1706795033855-eee02f726868?auto=format&fit=crop&w=1400&q=70" alt="Rolled towels laid out on a treatment bed" loading="lazy">
+    </figure>
+
+    <p class="body-text fade-up">
       My relationship with massage began long before I ever considered it a profession. As a child, my mum would often tell me that I was good with my hands and ask me to work on the knots in her shoulders. I was only eight or nine years old, but I remember being fascinated by what happened in those moments — feeling the tension beneath my hands, working through it, and hearing the relief as each knot began to release.
     </p>
-<p class="body-text fade-up">
+    <p class="body-text fade-up">
       Even then, there was something I instinctively understood: what we carry in our minds can be held in our bodies.
     </p>
-<hr class="divider"/>
-<p class="body-text fade-up">
+    <hr class="divider">
+    <p class="body-text fade-up">
       The idea behind Liminal Light came later, while studying Anthropology, through the concept of <em>liminality</em>: the state of being in between what was and what comes next. The name also carries an artistic meaning: the quiet transition from darkness into light.
     </p>
-<p class="body-text fade-up">
+    <p class="body-text fade-up">
       For me, massage sits in that same space. Between tension and release. Between constant doing and the permission to stop.
     </p>
-<hr class="divider"/>
-<p class="body-text fade-up">
+    <hr class="divider">
+    <p class="body-text fade-up">
       I believe rest and recovery aren't luxuries for special occasions. They shape how you feel and function every day. So every treatment starts with you: what your body is carrying, what your life is asking of you, and what you need that day.
     </p>
-<p class="body-text fade-up">
+    <p class="body-text fade-up">
       Whether you come for deep relaxation, recovery, or simply a pause, my intention is the same: to help you release what you're holding and leave feeling better than when you arrived.
     </p>
-<p class="therapist-signoff fade-up">— Sarah</p>
-</div>
+
+    <p class="therapist-signoff fade-up">— Sarah</p>
+  </div>
 </section>
+
 <!-- IMAGE BREAK (stock placeholder — replace with own photo) -->
 <div class="image-break">
-<img alt="Calm sea beneath golden clouds" loading="lazy" src="https://images.unsplash.com/photo-1444044205806-38f3ed106c10?auto=format&amp;fit=crop&amp;w=2000&amp;q=70"/>
-<p class="image-break-line fade-up">Somewhere to land.</p>
+  <img src="https://images.unsplash.com/photo-1444044205806-38f3ed106c10?auto=format&fit=crop&w=2000&q=70" alt="Calm sea beneath golden clouds" loading="lazy">
+  <p class="image-break-line fade-up">Somewhere to land.</p>
 </div>
+
 <!-- WHO THIS IS FOR -->
+
 <section class="motivations" id="motivations">
-<div class="glow glow-amber" style="top:10%; left:8%; opacity:0.4;"></div>
-<div class="section-inner" style="max-width:980px;">
-<div class="section-label fade-up">
+
+  <div class="glow glow-amber" style="top:10%; left:8%; opacity:0.4;"></div>
+
+  <div class="section-inner" style="max-width:980px;">
+
+    <div class="section-label fade-up">
       II — Who This Is For
     </div>
-<h2 class="section-heading fade-up">
-      Three paths.<br/>
+
+    <h2 class="section-heading fade-up">
+      Three paths.<br>
       One <em>space in between.</em>
-</h2>
-<p class="body-text fade-up">
+    </h2>
+
+    <p class="body-text fade-up">
       Whatever brought you here, the approach is the same: start with the issue, work on it during the treatment, and help you leave feeling the difference.
     </p>
-<div class="motivation-grid fade-up">
-<div class="motivation-card" id="pillar-sleep">
-<p class="motivation-eyebrow">When Rest Won't Come</p>
-<h3 class="motivation-title">Restorative Sleep</h3>
-<p class="motivation-desc">
+
+    <div class="motivation-grid fade-up">
+
+      <div class="motivation-card">
+        <p class="motivation-eyebrow">When Rest Won't Come</p>
+        <h3 class="motivation-title">Restorative Sleep</h3>
+        <p class="motivation-desc">
           Insomnia isn't just tiredness, it's a body that's forgotten how to let go. Each treatment is built to slow you down and ease physical tension so your body can settle. The aim is better rest, and trust in your own sleep again.
         </p>
-</div>
-<div class="motivation-card" id="pillar-hormones">
-<p class="motivation-eyebrow">When Your Body Feels Unfamiliar</p>
-<h3 class="motivation-title">Hormonal Balance</h3>
-<p class="motivation-desc">
+      </div>
+
+      <div class="motivation-card">
+        <p class="motivation-eyebrow">When Your Body Feels Unfamiliar</p>
+        <h3 class="motivation-title">Hormonal Balance</h3>
+        <p class="motivation-desc">
           Hormonal shifts, in women and men alike, can leave sleep, mood and the body feeling out of sync. Treatment here isn't about fixing what's "wrong". It's a pause inside the change, time for your body to unwind and breathe. The aim is steadiness within how things are now.
         </p>
-</div>
-<div class="motivation-card" id="pillar-recovery">
-<p class="motivation-eyebrow">When You've Asked A Lot Of Your Body</p>
-<h3 class="motivation-title">Active Recovery</h3>
-<p class="motivation-desc">
+      </div>
+
+      <div class="motivation-card">
+        <p class="motivation-eyebrow">When You've Asked A Lot Of Your Body</p>
+        <h3 class="motivation-title">Active Recovery</h3>
+        <p class="motivation-desc">
           Training, hiking, long days on your feet: the active life takes a lot from your body. Deep tissue work targets the tension and tightness training leaves behind, giving your muscles time to recover between one effort and the next, so you can show up again.
         </p>
-</div>
-</div>
-</div>
+      </div>
+
+    </div>
+
+  </div>
+
 </section>
+
 <!-- SERVICES / PRICING -->
+
 <section class="services" id="services">
-<div class="section-inner" style="max-width:980px;">
-<div class="section-label fade-up">
+
+  <div class="section-inner" style="max-width:980px;">
+
+    <div class="section-label fade-up">
       III — The Treatments
     </div>
-<h2 class="section-heading fade-up">
-      Restoration,<br/>
-<em>tailored to time.</em>
-</h2>
-<p class="body-text fade-up">
+
+    <h2 class="section-heading fade-up">
+      Restoration,<br>
+      <em>tailored to time.</em>
+    </h2>
+
+    <p class="body-text fade-up">
       Every treatment is fully customisable to your needs, whether you're here for sleep, for hormonal balance, or for recovery after training. All prices in BBD.
     </p>
-<!-- Stock placeholder — replace with own photo -->
-<figure class="section-figure is-wide fade-up">
-<img alt="A bottle of massage oil beside a folded white towel" loading="lazy" src="https://images.unsplash.com/photo-1737064295113-48299903f612?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"/>
-</figure>
-<p class="area-note fade-up">Choose Your Setting</p>
-<div class="setting-grid fade-up">
-<div class="setting-card">
-<p class="setting-label">Home Studio</p>
-<h3 class="setting-title">Step away. A retreat of your own.</h3>
-<p class="setting-desc">
+
+    <!-- Stock placeholder — replace with own photo -->
+    <figure class="section-figure is-wide fade-up">
+      <img src="https://images.unsplash.com/photo-1737064295113-48299903f612?auto=format&fit=crop&w=1400&q=70" alt="A bottle of massage oil beside a folded white towel" loading="lazy">
+    </figure>
+
+    <p class="area-note fade-up">Choose Your Setting</p>
+
+    <div class="setting-grid fade-up">
+
+      <div class="setting-card">
+        <p class="setting-label">Home Studio</p>
+        <h3 class="setting-title">Step away. A retreat of your own.</h3>
+        <p class="setting-desc">
           A quiet, private studio in St James, set aside for your session alone. For the days when leaving your own four walls is part of the reset, the same care, a change of scene.
         </p>
-</div>
-<div class="setting-card">
-<p class="setting-label">Mobile Service</p>
-<h3 class="setting-title">The sanctuary comes to you.</h3>
-<p class="setting-desc">
+      </div>
+
+      <div class="setting-card">
+        <p class="setting-label">Mobile Service</p>
+        <h3 class="setting-title">The sanctuary comes to you.</h3>
+        <p class="setting-desc">
           Your own space, held for an hour as a place of stillness. No travel, no waiting room, just skilled, attentive touch, brought directly to you, wherever you are in Barbados.
         </p>
-</div>
-</div>
-<div class="pricing-toggle fade-up">
-<button class="toggle-btn is-active" data-setting="studio" data-setting-label="Home Studio — treatment at Liminal Light studio, St James" type="button">Home Studio</button>
-<button class="toggle-btn" data-setting="mobile" data-setting-label="Mobile — treatment at client's location" type="button">Mobile</button>
-</div>
-<div class="price-panel" data-panel="studio">
-<p class="area-note">Home Studio — St James, By Private Appointment</p>
-<div class="price-groups">
-<div class="price-group focused-group">
-<h3 class="price-group-title">Taster &amp; Focused Sessions</h3>
-<p class="price-group-note">One area of the body, worked properly. Choose from: head &amp; face, neck &amp; shoulders, full back, lower back &amp; hips, legs &amp; feet, or arms &amp; hands. For more than one area, book a full-body massage and tell me where to focus.</p>
-<ul class="price-list">
-<li class="price-row">
-<span class="price-row-name">Taster Session<small>A first taste of my work. Includes $20 off standard rates on a full-body massage of 60 minutes or longer, booked within 30 days.</small></span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">20 min</span><span>$55 BBD</span></span>
-</span>
-</li>
-<li class="price-row">
-<span class="price-row-name">Focused Session<small>Priced below full body, with time to go deeper on one area</small></span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">30 min</span><span>$85 BBD</span></span>
-<span class="price-option"><span class="price-option-label">45 min</span><span>$120 BBD</span></span>
-</span>
-</li>
-<li class="price-row">
-<span class="price-row-name">Sleep Ritual<small>Head, face, hands and feet in one unhurried session</small></span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">60 min</span><span>$170 BBD</span></span>
-</span>
-</li>
-</ul>
-</div>
-<div class="price-group">
-<h3 class="price-group-title">Solo Massage <span class="intro-badge">Introductory Rate</span></h3>
-<p class="price-group-note">Standard rates shown crossed out. Introductory rates apply to the first 20 full-body massage clients.</p>
-<ul class="price-list">
-<li class="price-row">
-<span>30 min</span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$120</span><span>$105 BBD</span></span>
-<span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$130</span><span>$115 BBD</span></span>
-</span>
-</li>
-<li class="price-row">
-<span>45 min</span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$160</span><span>$145 BBD</span></span>
-<span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$175</span><span>$157 BBD</span></span>
-</span>
-</li>
-<li class="price-row">
-<span>60 min</span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$185</span><span>$170 BBD</span></span>
-<span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$195</span><span>$185 BBD</span></span>
-</span>
-</li>
-<li class="price-row">
-<span>90 min</span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$250</span><span>$230 BBD</span></span>
-<span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$265</span><span>$250 BBD</span></span>
-</span>
-</li>
-<li class="price-row">
-<span>120 min</span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$310</span><span>$280 BBD</span></span>
-<span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$330</span><span>$305 BBD</span></span>
-</span>
-</li>
-<li class="price-row">
-<span class="price-row-name">Add-on<small>15 minutes of head &amp; face, neck &amp; shoulders, or legs &amp; feet, added to a full-body massage</small></span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">+15 min</span><span>$40 BBD</span></span>
-</span>
-</li>
-</ul>
-</div>
-<div class="price-group pending">
-<h3 class="price-group-title">Couples Massage <span class="coming-soon-badge">Coming Soon</span></h3>
-<ul class="price-list">
-<li class="price-row"><span>60 min</span><span>$310 BBD</span></li>
-<li class="price-row"><span>90 min</span><span>$410 BBD</span></li>
-</ul>
-</div>
-</div>
-<p class="mobile-note">
-<strong>Home Studio rates carry no travel overhead</strong> — held by private appointment in St James.
+      </div>
+
+    </div>
+
+    <div class="pricing-toggle fade-up">
+      <button type="button" class="toggle-btn is-active" data-setting="studio" data-setting-label="Home Studio — treatment at Liminal Light studio, St James">Home Studio</button>
+      <button type="button" class="toggle-btn" data-setting="mobile" data-setting-label="Mobile — treatment at client's location">Mobile</button>
+    </div>
+
+    <div class="price-panel" data-panel="studio">
+
+      <p class="area-note">Home Studio — St James, By Private Appointment</p>
+
+      <div class="price-groups">
+
+        <div class="price-group focused-group">
+          <h3 class="price-group-title">Taster &amp; Focused Sessions</h3>
+          <p class="price-group-note">One area of the body, worked properly. Choose from: head &amp; face, neck &amp; shoulders, full back, lower back &amp; hips, legs &amp; feet, or arms &amp; hands. For more than one area, book a full-body massage and tell me where to focus.</p>
+          <ul class="price-list">
+            <li class="price-row">
+              <span class="price-row-name">Taster Session<small>A first taste of my work. Includes $20 off standard rates on a full-body massage of 60 minutes or longer, booked within 30 days.</small></span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">20 min</span><span>$55 BBD</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span class="price-row-name">Focused Session<small>Priced below full body, with time to go deeper on one area</small></span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">30 min</span><span>$85 BBD</span></span>
+                <span class="price-option"><span class="price-option-label">45 min</span><span>$120 BBD</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span class="price-row-name">Sleep Ritual<small>Head, face, hands and feet in one unhurried session</small></span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">60 min</span><span>$170 BBD</span></span>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="price-group">
+          <h3 class="price-group-title">Solo Massage <span class="intro-badge">Introductory Rate</span></h3>
+          <p class="price-group-note">Standard rates shown crossed out. Introductory rates apply to the first 20 full-body massage clients.</p>
+          <ul class="price-list">
+            <li class="price-row">
+              <span>30 min</span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$120</span><span>$105 BBD</span></span>
+                <span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$130</span><span>$115 BBD</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span>45 min</span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$160</span><span>$145 BBD</span></span>
+                <span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$175</span><span>$157 BBD</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span>60 min</span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$185</span><span>$170 BBD</span></span>
+                <span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$195</span><span>$185 BBD</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span>90 min</span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$250</span><span>$230 BBD</span></span>
+                <span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$265</span><span>$250 BBD</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span>120 min</span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$310</span><span>$280 BBD</span></span>
+                <span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$330</span><span>$305 BBD</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span class="price-row-name">Add-on<small>15 minutes of head &amp; face, neck &amp; shoulders, or legs &amp; feet, added to a full-body massage</small></span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">+15 min</span><span>$40 BBD</span></span>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="price-group pending">
+          <h3 class="price-group-title">Couples Massage <span class="coming-soon-badge">Coming Soon</span></h3>
+          <ul class="price-list">
+            <li class="price-row"><span>60 min</span><span>$310 BBD</span></li>
+            <li class="price-row"><span>90 min</span><span>$410 BBD</span></li>
+          </ul>
+        </div>
+
+
+      </div>
+
+      <p class="mobile-note">
+        <strong>Home Studio rates carry no travel overhead</strong> — held by private appointment in St James.
       </p>
-</div>
-<div class="price-panel" data-panel="mobile" style="display:none;">
-<p class="area-note">Service Area — Island Wide, Barbados</p>
-<div class="price-groups">
-<div class="price-group focused-group">
-<h3 class="price-group-title">Taster &amp; Focused Sessions</h3>
-<p class="price-group-note">One area of the body, worked properly. Choose from: head &amp; face, neck &amp; shoulders, full back, lower back &amp; hips, legs &amp; feet, or arms &amp; hands. For more than one area, book a full-body massage and tell me where to focus.</p>
-<ul class="price-list">
-<li class="price-row">
-<span class="price-row-name">Taster Session<small>Tasters are held at the Home Studio in St James.</small></span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">20 min</span><span>Studio only</span></span>
-</span>
-</li>
-<li class="price-row">
-<span class="price-row-name">Focused Session<small>Priced below full body, with time to go deeper on one area</small></span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">30 min</span><span>$105 BBD</span></span>
-<span class="price-option"><span class="price-option-label">45 min</span><span>$145 BBD</span></span>
-</span>
-</li>
-<li class="price-row">
-<span class="price-row-name">Sleep Ritual<small>Head, face, hands and feet in one unhurried session</small></span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">60 min</span><span>$190 BBD</span></span>
-</span>
-</li>
-</ul>
-</div>
-<div class="price-group">
-<h3 class="price-group-title">Solo Massage <span class="intro-badge">Introductory Rate</span></h3>
-<p class="price-group-note">Standard rates shown crossed out. Introductory rates apply to the first 20 full-body massage clients.</p>
-<ul class="price-list">
-<li class="price-row">
-<span>30 min</span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$135</span><span>$115 BBD</span></span>
-<span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$145</span><span>$125 BBD</span></span>
-</span>
-</li>
-<li class="price-row">
-<span>45 min</span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$180</span><span>$160 BBD</span></span>
-<span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$195</span><span>$172 BBD</span></span>
-</span>
-</li>
-<li class="price-row">
-<span>60 min</span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$215</span><span>$190 BBD</span></span>
-<span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$230</span><span>$205 BBD</span></span>
-</span>
-</li>
-<li class="price-row">
-<span>90 min</span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$285</span><span>$255 BBD</span></span>
-<span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$305</span><span>$275 BBD</span></span>
-</span>
-</li>
-<li class="price-row">
-<span>120 min</span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$350</span><span>$310 BBD</span></span>
-<span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$370</span><span>$335 BBD</span></span>
-</span>
-</li>
-<li class="price-row">
-<span class="price-row-name">Add-on<small>15 minutes of head &amp; face, neck &amp; shoulders, or legs &amp; feet, added to a full-body massage</small></span>
-<span class="price-duo">
-<span class="price-option"><span class="price-option-label">+15 min</span><span>$40 BBD</span></span>
-</span>
-</li>
-</ul>
-</div>
-<div class="price-group pending">
-<h3 class="price-group-title">Couples Massage <span class="coming-soon-badge">Coming Soon</span></h3>
-<ul class="price-list">
-<li class="price-row"><span>60 min</span><span>$345 BBD</span></li>
-<li class="price-row"><span>90 min</span><span>$460 BBD</span></li>
-</ul>
-</div>
-</div>
-<p class="mobile-note">
+
+    </div>
+
+    <div class="price-panel" data-panel="mobile" style="display:none;">
+
+      <p class="area-note">Service Area — Island Wide, Barbados</p>
+
+      <div class="price-groups">
+
+        <div class="price-group focused-group">
+          <h3 class="price-group-title">Taster &amp; Focused Sessions</h3>
+          <p class="price-group-note">One area of the body, worked properly. Choose from: head &amp; face, neck &amp; shoulders, full back, lower back &amp; hips, legs &amp; feet, or arms &amp; hands. For more than one area, book a full-body massage and tell me where to focus.</p>
+          <ul class="price-list">
+            <li class="price-row">
+              <span class="price-row-name">Taster Session<small>Tasters are held at the Home Studio in St James.</small></span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">20 min</span><span>Studio only</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span class="price-row-name">Focused Session<small>Priced below full body, with time to go deeper on one area</small></span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">30 min</span><span>$105 BBD</span></span>
+                <span class="price-option"><span class="price-option-label">45 min</span><span>$145 BBD</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span class="price-row-name">Sleep Ritual<small>Head, face, hands and feet in one unhurried session</small></span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">60 min</span><span>$190 BBD</span></span>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="price-group">
+          <h3 class="price-group-title">Solo Massage <span class="intro-badge">Introductory Rate</span></h3>
+          <p class="price-group-note">Standard rates shown crossed out. Introductory rates apply to the first 20 full-body massage clients.</p>
+          <ul class="price-list">
+            <li class="price-row">
+              <span>30 min</span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$135</span><span>$115 BBD</span></span>
+                <span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$145</span><span>$125 BBD</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span>45 min</span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$180</span><span>$160 BBD</span></span>
+                <span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$195</span><span>$172 BBD</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span>60 min</span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$215</span><span>$190 BBD</span></span>
+                <span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$230</span><span>$205 BBD</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span>90 min</span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$285</span><span>$255 BBD</span></span>
+                <span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$305</span><span>$275 BBD</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span>120 min</span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">Swedish</span><span class="price-was">$350</span><span>$310 BBD</span></span>
+                <span class="price-option"><span class="price-option-label">Deep Tissue</span><span class="price-was">$370</span><span>$335 BBD</span></span>
+              </span>
+            </li>
+            <li class="price-row">
+              <span class="price-row-name">Add-on<small>15 minutes of head &amp; face, neck &amp; shoulders, or legs &amp; feet, added to a full-body massage</small></span>
+              <span class="price-duo">
+                <span class="price-option"><span class="price-option-label">+15 min</span><span>$40 BBD</span></span>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="price-group pending">
+          <h3 class="price-group-title">Couples Massage <span class="coming-soon-badge">Coming Soon</span></h3>
+          <ul class="price-list">
+            <li class="price-row"><span>60 min</span><span>$345 BBD</span></li>
+            <li class="price-row"><span>90 min</span><span>$460 BBD</span></li>
+          </ul>
+        </div>
+
+
+      </div>
+
+      <p class="mobile-note">
         Prices reflect St James and surrounding areas. <strong>Liminal Light comes to you</strong> — for locations further afield, message me and I'll confirm your rate.
       </p>
-</div>
-<p class="intro-note fade-up">
+
+    </div>
+
+    <p class="intro-note fade-up">
       Introductory rates are for the first 20 clients booking a full-body massage directly. Taster clients receive $20 off standard rates instead. Taster and focused session prices are fixed. Deep Tissue reflects a small premium for the additional pressure and technique the treatment requires.
     </p>
-</div>
+
+  </div>
+
 </section>
+
 <!-- IMAGE BREAK (stock placeholder — replace with own photo) -->
 <div class="image-break">
-<img alt="Calm sea at golden hour" loading="lazy" src="https://images.unsplash.com/photo-1569154107747-fb00e3b3430d?auto=format&amp;fit=crop&amp;w=2000&amp;q=70"/>
-<p class="image-break-line fade-up">When you're ready.</p>
+  <img src="https://images.unsplash.com/photo-1569154107747-fb00e3b3430d?auto=format&fit=crop&w=2000&q=70" alt="Calm sea at golden hour" loading="lazy">
+  <p class="image-break-line fade-up">When you're ready.</p>
 </div>
+
 <!-- YOUR STUDIO VISIT -->
+
 <section class="studio-visit" id="studio-visit">
-<div class="section-inner" style="max-width:980px;">
-<div class="section-label fade-up">
+
+  <div class="section-inner" style="max-width:980px;">
+
+    <div class="section-label fade-up">
       IV — Your Studio Visit
     </div>
-<h2 class="section-heading fade-up">
-      What to expect,<br/>
-<em>from booking to heading home.</em>
-</h2>
-<div class="visit-grid fade-up">
-<div class="motivation-card">
-<p class="motivation-eyebrow">01 — Before You Arrive</p>
-<p class="motivation-desc">Once your booking is confirmed, I'll send the studio address, directions and parking details by email or WhatsApp. Wear whatever you're comfortable in. Everything else is provided.</p>
-</div>
-<div class="motivation-card">
-<p class="motivation-eyebrow">02 — Arriving</p>
-<p class="motivation-desc">I'll meet you at the door. Please arrive on time rather than early, so the space is ready for you. The studio is a private space used only for treatments, and the house is quiet during appointments.</p>
-</div>
-<div class="motivation-card">
-<p class="motivation-eyebrow">03 — Before We Begin</p>
-<p class="motivation-desc">We'll take a few minutes to go over your consultation: how you're feeling, where you're holding tension, and anything that's changed since you booked. Your session is shaped from there.</p>
-</div>
-<div class="motivation-card">
-<p class="motivation-eyebrow">04 — Your Privacy</p>
-<p class="motivation-desc">I'll step out while you undress to your comfort level and settle under the sheets on the table. You're properly draped throughout, and only the area I'm working on is uncovered. You're welcome to keep your underwear on.</p>
-</div>
-<div class="motivation-card">
-<p class="motivation-eyebrow">05 — During Your Treatment</p>
-<p class="motivation-desc">If you'd like lighter pressure at any point, just say "pressure" and I'll ease off straight away. No explanation needed.</p>
-</div>
-<div class="motivation-card">
-<p class="motivation-eyebrow">06 — Afterwards</p>
-<p class="motivation-desc">Take your time getting up. I'll share what I noticed during your session and what may help before your next one.</p>
-</div>
-<div class="motivation-card">
-<p class="motivation-eyebrow">07 — Payment</p>
-<p class="motivation-desc">Payment is taken at the end of your visit, by cash or BiMPay bank transfer.</p>
-</div>
-</div>
-</div>
+
+    <h2 class="section-heading fade-up">
+      What to expect,<br>
+      <em>from booking to heading home.</em>
+    </h2>
+
+    <div class="visit-grid fade-up">
+
+      <div class="motivation-card">
+        <p class="motivation-eyebrow">01 — Before You Arrive</p>
+        <p class="motivation-desc">Once your booking is confirmed, I'll send the studio address, directions and parking details by email or WhatsApp. Wear whatever you're comfortable in. Everything else is provided.</p>
+      </div>
+
+      <div class="motivation-card">
+        <p class="motivation-eyebrow">02 — Arriving</p>
+        <p class="motivation-desc">I'll meet you at the door. Please arrive on time rather than early, so the space is ready for you. The studio is a private space used only for treatments, and the house is quiet during appointments.</p>
+      </div>
+
+      <div class="motivation-card">
+        <p class="motivation-eyebrow">03 — Before We Begin</p>
+        <p class="motivation-desc">We'll take a few minutes to go over your consultation: how you're feeling, where you're holding tension, and anything that's changed since you booked. Your session is shaped from there.</p>
+      </div>
+
+      <div class="motivation-card">
+        <p class="motivation-eyebrow">04 — Your Privacy</p>
+        <p class="motivation-desc">I'll step out while you undress to your comfort level and settle under the sheets on the table. You're properly draped throughout, and only the area I'm working on is uncovered. You're welcome to keep your underwear on.</p>
+      </div>
+
+      <div class="motivation-card">
+        <p class="motivation-eyebrow">05 — During Your Treatment</p>
+        <p class="motivation-desc">If you'd like lighter pressure at any point, just say "pressure" and I'll ease off straight away. No explanation needed.</p>
+      </div>
+
+      <div class="motivation-card">
+        <p class="motivation-eyebrow">06 — Afterwards</p>
+        <p class="motivation-desc">Take your time getting up. I'll share what I noticed during your session and what may help before your next one.</p>
+      </div>
+
+      <div class="motivation-card">
+        <p class="motivation-eyebrow">07 — Payment</p>
+        <p class="motivation-desc">Payment is taken at the end of your visit, by cash or BiMPay bank transfer.</p>
+      </div>
+
+    </div>
+
+  </div>
+
 </section>
+
 <!-- BOOKING FORM -->
+
 <section class="booking" id="booking">
-<div class="section-inner" style="max-width:900px;">
-<div class="section-label fade-up">
+
+  <div class="section-inner" style="max-width:900px;">
+
+    <div class="section-label fade-up">
       V — Request Your Treatment
     </div>
-<h2 class="section-heading fade-up">
-      Tell me what<br/>
+
+    <h2 class="section-heading fade-up">
+      Tell me what<br>
       you <em>need.</em>
-</h2>
-<p class="body-text fade-up">
+    </h2>
+
+    <p class="body-text fade-up">
       Choose your setting, then start with a taster or focused session, book a full-body massage, or both, and share a few details. I'll confirm your appointment by email or WhatsApp within 24 hours.
     </p>
-<div class="setmore-book fade-up">
-<p class="setmore-book-label">Book online</p>
-<button class="anywhere-book-now-button" data-booking-url="https://liminallight.setmore.com" data-new-tab="false" id="Anywhere_button_iframe">
+
+    <div class="setmore-book fade-up">
+      <p class="setmore-book-label">Book online</p>
+      <button
+        id="Anywhere_button_iframe"
+        class="anywhere-book-now-button"
+        data-booking-url="https://liminallight.setmore.com"
+        data-new-tab="false">
         Book now
       </button>
-<p class="setmore-book-note">
+      <p class="setmore-book-note">
         Choose a time that suits you and book instantly. Prefer to send a request instead? Use the form below.
       </p>
-</div>
-<div class="pricing-toggle fade-up" id="bookingSettingToggle">
-<button class="toggle-btn is-active" data-setting="studio" data-setting-label="Home Studio — treatment at Liminal Light studio, St James" type="button">Home Studio</button>
-<button class="toggle-btn" data-setting="mobile" data-setting-label="Mobile — treatment at client's location" type="button">Mobile</button>
-</div>
-<form class="fade-up" id="requestForm">
-<div class="disclaimer-box">
-<p>
-<strong>A note on Deep Tissue:</strong> this style may not be suitable if you are pregnant, have certain injuries, or have a blood pressure condition. If any of this applies to you, please select "Not Sure" or mention it in the notes below so I can discuss the safest option with you before your session.
+    </div>
+
+    <div class="pricing-toggle fade-up" id="bookingSettingToggle">
+      <button type="button" class="toggle-btn is-active" data-setting="studio" data-setting-label="Home Studio — treatment at Liminal Light studio, St James">Home Studio</button>
+      <button type="button" class="toggle-btn" data-setting="mobile" data-setting-label="Mobile — treatment at client's location">Mobile</button>
+    </div>
+
+    <form id="requestForm" class="fade-up">
+
+      <div class="disclaimer-box">
+        <p>
+          <strong>A note on Deep Tissue:</strong> this style may not be suitable if you are pregnant, have certain injuries, or have a blood pressure condition. If any of this applies to you, please select "Not Sure" or mention it in the notes below so I can discuss the safest option with you before your session.
         </p>
-</div>
-<!-- PART A -->
-<div class="form-part">
-<p class="form-part-label">Part A</p>
-<h3 class="form-part-title">Taster or Focused Session</h3>
-<p class="waitlist-note">
+      </div>
+
+      <!-- PART A -->
+      <div class="form-part">
+        <p class="form-part-label">Part A</p>
+        <h3 class="form-part-title">Taster or Focused Session</h3>
+        <p class="waitlist-note">
           One area of the body, worked properly. Same price whichever style you choose.
         </p>
-<p class="area-note">Step 1 — Session length</p>
-<div class="checkbox-grid" data-single-select="">
-<label class="checkbox-item">
-<input data-duration="Taster Session — 20 min" data-mobile-price="" data-studio-only="true" data-studio-price="55" name="focused" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">Taster Session — 20 min</span><span class="service-desc">Home Studio only</span><span class="service-price">$55 BBD</span></span>
-</label>
-<label class="checkbox-item">
-<input data-duration="Focused Session — 30 min" data-mobile-price="105" data-studio-price="85" name="focused" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">Focused Session — 30 min</span><span class="service-price">$105 BBD</span></span>
-</label>
-<label class="checkbox-item">
-<input data-duration="Focused Session — 45 min" data-mobile-price="145" data-studio-price="120" name="focused" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">Focused Session — 45 min</span><span class="service-price">$145 BBD</span></span>
-</label>
-</div>
-<p class="area-note">Step 2 — Style</p>
-<div class="checkbox-grid">
-<label class="checkbox-item">
-<input checked="" name="styleA" type="radio" value="Swedish / Therapeutic Relaxation"/>
-<span class="checkbox-label">
-<span class="service-name">Swedish / Therapeutic Relaxation</span>
-<span class="service-desc">Lighter, flowing pressure to ease tension and calm the nervous system.</span>
-</span>
-</label>
-<label class="checkbox-item">
-<input name="styleA" type="radio" value="Deep Tissue"/>
-<span class="checkbox-label">
-<span class="service-name">Deep Tissue</span>
-<span class="service-desc">Firmer, targeted pressure for chronic tightness, muscle-specific work, or post-training recovery.</span>
-</span>
-</label>
-<label class="checkbox-item">
-<input name="styleA" type="radio" value="Not sure — recommend on arrival"/>
-<span class="checkbox-label">
-<span class="service-name">Not Sure</span>
-<span class="service-desc">Let me assess and recommend the best approach on the day.</span>
-</span>
-</label>
-</div>
-<p class="area-note">Step 3 — Focus area</p>
-<div class="checkbox-grid" id="focusAreaGrid">
-<label class="checkbox-item">
-<input name="focusArea" type="radio" value="Head &amp; Face"/>
-<span class="checkbox-label"><span class="service-name">Head &amp; Face</span></span>
-</label>
-<label class="checkbox-item">
-<input name="focusArea" type="radio" value="Neck &amp; Shoulders"/>
-<span class="checkbox-label"><span class="service-name">Neck &amp; Shoulders</span></span>
-</label>
-<label class="checkbox-item">
-<input name="focusArea" type="radio" value="Full Back"/>
-<span class="checkbox-label"><span class="service-name">Full Back</span></span>
-</label>
-<label class="checkbox-item">
-<input name="focusArea" type="radio" value="Lower Back &amp; Hips"/>
-<span class="checkbox-label"><span class="service-name">Lower Back &amp; Hips</span></span>
-</label>
-<label class="checkbox-item">
-<input name="focusArea" type="radio" value="Legs &amp; Feet"/>
-<span class="checkbox-label"><span class="service-name">Legs &amp; Feet</span></span>
-</label>
-<label class="checkbox-item">
-<input name="focusArea" type="radio" value="Arms &amp; Hands"/>
-<span class="checkbox-label"><span class="service-name">Arms &amp; Hands</span></span>
-</label>
-</div>
-<p class="form-part-note">Want more than one area, or a full hour? Book a full-body massage in Part B and tell me in the notes where to focus.</p>
-<p class="form-part-note">Had a taster? You get $20 off standard rates on a full-body massage of 60 minutes or longer, booked within 30 days. Claim it in Part B, Step 4.</p>
-</div>
-<p class="form-part-or">Book Part A, Part B, or both.</p>
-<!-- PART B -->
-<div class="form-part">
-<p class="form-part-label">Part B</p>
-<h3 class="form-part-title">Full-Body Massage</h3>
-<p class="waitlist-note">
+
+        <p class="area-note">Step 1 — Session length</p>
+        <div class="checkbox-grid" data-single-select>
+          <label class="checkbox-item">
+            <input type="checkbox" name="focused" data-duration="Taster Session — 20 min" data-mobile-price="" data-studio-price="55" data-studio-only="true">
+            <span class="checkbox-label"><span class="service-name">Taster Session — 20 min</span><span class="service-desc">Home Studio only</span><span class="service-price">$55 BBD</span></span>
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" name="focused" data-duration="Focused Session — 30 min" data-mobile-price="105" data-studio-price="85">
+            <span class="checkbox-label"><span class="service-name">Focused Session — 30 min</span><span class="service-price">$105 BBD</span></span>
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" name="focused" data-duration="Focused Session — 45 min" data-mobile-price="145" data-studio-price="120">
+            <span class="checkbox-label"><span class="service-name">Focused Session — 45 min</span><span class="service-price">$145 BBD</span></span>
+          </label>
+        </div>
+
+        <p class="area-note">Step 2 — Style</p>
+        <div class="checkbox-grid">
+          <label class="checkbox-item">
+            <input type="radio" name="styleA" value="Swedish / Therapeutic Relaxation" checked>
+            <span class="checkbox-label">
+              <span class="service-name">Swedish / Therapeutic Relaxation</span>
+              <span class="service-desc">Lighter, flowing pressure to ease tension and calm the nervous system.</span>
+            </span>
+          </label>
+          <label class="checkbox-item">
+            <input type="radio" name="styleA" value="Deep Tissue">
+            <span class="checkbox-label">
+              <span class="service-name">Deep Tissue</span>
+              <span class="service-desc">Firmer, targeted pressure for chronic tightness, muscle-specific work, or post-training recovery.</span>
+            </span>
+          </label>
+          <label class="checkbox-item">
+            <input type="radio" name="styleA" value="Not sure — recommend on arrival">
+            <span class="checkbox-label">
+              <span class="service-name">Not Sure</span>
+              <span class="service-desc">Let me assess and recommend the best approach on the day.</span>
+            </span>
+          </label>
+        </div>
+
+        <p class="area-note">Step 3 — Focus area</p>
+        <div class="checkbox-grid" id="focusAreaGrid">
+          <label class="checkbox-item">
+            <input type="radio" name="focusArea" value="Head &amp; Face">
+            <span class="checkbox-label"><span class="service-name">Head &amp; Face</span></span>
+          </label>
+          <label class="checkbox-item">
+            <input type="radio" name="focusArea" value="Neck &amp; Shoulders">
+            <span class="checkbox-label"><span class="service-name">Neck &amp; Shoulders</span></span>
+          </label>
+          <label class="checkbox-item">
+            <input type="radio" name="focusArea" value="Full Back">
+            <span class="checkbox-label"><span class="service-name">Full Back</span></span>
+          </label>
+          <label class="checkbox-item">
+            <input type="radio" name="focusArea" value="Lower Back &amp; Hips">
+            <span class="checkbox-label"><span class="service-name">Lower Back &amp; Hips</span></span>
+          </label>
+          <label class="checkbox-item">
+            <input type="radio" name="focusArea" value="Legs &amp; Feet">
+            <span class="checkbox-label"><span class="service-name">Legs &amp; Feet</span></span>
+          </label>
+          <label class="checkbox-item">
+            <input type="radio" name="focusArea" value="Arms &amp; Hands">
+            <span class="checkbox-label"><span class="service-name">Arms &amp; Hands</span></span>
+          </label>
+        </div>
+
+        <p class="form-part-note">Want more than one area, or a full hour? Book a full-body massage in Part B and tell me in the notes where to focus.</p>
+        <p class="form-part-note">Had a taster? You get $20 off standard rates on a full-body massage of 60 minutes or longer, booked within 30 days. Claim it in Part B, Step 4.</p>
+      </div>
+
+      <p class="form-part-or">Book Part A, Part B, or both.</p>
+
+      <!-- PART B -->
+      <div class="form-part">
+        <p class="form-part-label">Part B</p>
+        <h3 class="form-part-title">Full-Body Massage</h3>
+        <p class="waitlist-note">
           Your whole body, at your chosen length. Deep Tissue carries a small premium over Swedish, shown in the prices once selected.
         </p>
-<p class="area-note">Step 1 — Session length</p>
-<p class="form-part-note" style="margin-top:0.6rem;">Introductory rates shown. The standard rate is struck through.</p>
-<div class="checkbox-grid" data-single-select="">
-<label class="checkbox-item">
-<input data-duration="30-min Massage" data-minutes="30" data-mobile-price="115" data-mobile-price-deep="125" data-mobile-std="135" data-mobile-std-deep="145" data-studio-price="105" data-studio-price-deep="115" data-studio-std="120" data-studio-std-deep="130" name="service" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">30-min Massage</span><span class="service-price">$115 BBD</span></span>
-</label>
-<label class="checkbox-item">
-<input data-duration="45-min Massage" data-minutes="45" data-mobile-price="160" data-mobile-price-deep="172" data-mobile-std="180" data-mobile-std-deep="195" data-studio-price="145" data-studio-price-deep="157" data-studio-std="160" data-studio-std-deep="175" name="service" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">45-min Massage</span><span class="service-price">$160 BBD</span></span>
-</label>
-<label class="checkbox-item">
-<input data-duration="60-min Massage" data-minutes="60" data-mobile-price="190" data-mobile-price-deep="205" data-mobile-std="215" data-mobile-std-deep="230" data-studio-price="170" data-studio-price-deep="185" data-studio-std="185" data-studio-std-deep="195" name="service" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">60-min Massage</span><span class="service-price">$190 BBD</span></span>
-</label>
-<label class="checkbox-item">
-<input data-duration="90-min Massage" data-minutes="90" data-mobile-price="255" data-mobile-price-deep="275" data-mobile-std="285" data-mobile-std-deep="305" data-studio-price="230" data-studio-price-deep="250" data-studio-std="250" data-studio-std-deep="265" name="service" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">90-min Massage</span><span class="service-price">$255 BBD</span></span>
-</label>
-<label class="checkbox-item">
-<input data-duration="120-min Massage" data-minutes="120" data-mobile-price="310" data-mobile-price-deep="335" data-mobile-std="350" data-mobile-std-deep="370" data-studio-price="280" data-studio-price-deep="305" data-studio-std="310" data-studio-std-deep="330" name="service" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">120-min Massage</span><span class="service-price">$310 BBD</span></span>
-</label>
-</div>
-<p class="area-note">Step 2 — Style</p>
-<div class="checkbox-grid" id="styleToggle">
-<label class="checkbox-item">
-<input checked="" data-style-key="swedish" name="style" type="radio" value="Swedish / Therapeutic Relaxation"/>
-<span class="checkbox-label">
-<span class="service-name">Swedish / Therapeutic Relaxation</span>
-<span class="service-desc">Lighter, flowing pressure to ease tension and calm the nervous system.</span>
-</span>
-</label>
-<label class="checkbox-item">
-<input data-style-key="deep-tissue" name="style" type="radio" value="Deep Tissue"/>
-<span class="checkbox-label">
-<span class="service-name">Deep Tissue</span>
-<span class="service-desc">Firmer, targeted pressure for chronic tightness, muscle-specific work, or post-training recovery.</span>
-</span>
-</label>
-<label class="checkbox-item">
-<input data-style-key="swedish" name="style" type="radio" value="Not sure — recommend on arrival"/>
-<span class="checkbox-label">
-<span class="service-name">Not Sure</span>
-<span class="service-desc">Let me assess and recommend the best approach on the day. Priced as Swedish; adjusted with you on arrival if Deep Tissue suits better.</span>
-</span>
-</label>
-</div>
-<p class="area-note">Step 3 — Add extra focus (optional)</p>
-<p class="form-part-note" style="margin-top:0.6rem;">Add 15 minutes of focused work on one area.</p>
-<div class="checkbox-grid">
-<label class="checkbox-item">
-<input data-duration="Add-on: Neck &amp; Shoulders (+15 min)" data-mobile-price="40" data-studio-price="40" name="addon" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">Neck &amp; Shoulders (+15 min)</span><span class="service-price">$40 BBD</span></span>
-</label>
-<label class="checkbox-item">
-<input data-duration="Add-on: Head &amp; Face (+15 min)" data-mobile-price="40" data-studio-price="40" name="addon" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">Head &amp; Face (+15 min)</span><span class="service-price">$40 BBD</span></span>
-</label>
-<label class="checkbox-item">
-<input data-duration="Add-on: Legs &amp; Feet (+15 min)" data-mobile-price="40" data-studio-price="40" name="addon" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">Legs &amp; Feet (+15 min)</span><span class="service-price">$40 BBD</span></span>
-</label>
-</div>
-<p class="area-note">Step 4 — Taster credit</p>
-<div class="checkbox-grid">
-<label class="checkbox-item">
-<input id="tasterCredit" name="tasterCredit" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">I've had a taster in the last 30 days</span><span class="service-desc">Use my $20 credit: $20 off standard rates on a 60-minute or longer full-body massage</span></span>
-</label>
-</div>
-</div>
-<!-- SIGNATURE RITUAL -->
-<div class="form-part">
-<p class="form-part-label">Signature Ritual</p>
-<h3 class="form-part-title">Sleep Ritual</h3>
-<p class="waitlist-note">
+
+        <p class="area-note">Step 1 — Session length</p>
+        <p class="form-part-note" style="margin-top:0.6rem;">Introductory rates shown. The standard rate is struck through.</p>
+        <div class="checkbox-grid" data-single-select>
+          <label class="checkbox-item">
+            <input type="checkbox" name="service" data-duration="30-min Massage"
+                   data-mobile-price="115" data-studio-price="105"
+                   data-mobile-std="135" data-studio-std="120"
+                   data-mobile-std-deep="145" data-studio-std-deep="130" data-minutes="30"
+                   data-mobile-price-deep="125" data-studio-price-deep="115">
+            <span class="checkbox-label"><span class="service-name">30-min Massage</span><span class="service-price">$115 BBD</span></span>
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" name="service" data-duration="45-min Massage"
+                   data-mobile-price="160" data-studio-price="145"
+                   data-mobile-std="180" data-studio-std="160"
+                   data-mobile-std-deep="195" data-studio-std-deep="175" data-minutes="45"
+                   data-mobile-price-deep="172" data-studio-price-deep="157">
+            <span class="checkbox-label"><span class="service-name">45-min Massage</span><span class="service-price">$160 BBD</span></span>
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" name="service" data-duration="60-min Massage"
+                   data-mobile-price="190" data-studio-price="170"
+                   data-mobile-std="215" data-studio-std="185"
+                   data-mobile-std-deep="230" data-studio-std-deep="195" data-minutes="60"
+                   data-mobile-price-deep="205" data-studio-price-deep="185">
+            <span class="checkbox-label"><span class="service-name">60-min Massage</span><span class="service-price">$190 BBD</span></span>
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" name="service" data-duration="90-min Massage"
+                   data-mobile-price="255" data-studio-price="230"
+                   data-mobile-std="285" data-studio-std="250"
+                   data-mobile-std-deep="305" data-studio-std-deep="265" data-minutes="90"
+                   data-mobile-price-deep="275" data-studio-price-deep="250">
+            <span class="checkbox-label"><span class="service-name">90-min Massage</span><span class="service-price">$255 BBD</span></span>
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" name="service" data-duration="120-min Massage"
+                   data-mobile-price="310" data-studio-price="280"
+                   data-mobile-std="350" data-studio-std="310"
+                   data-mobile-std-deep="370" data-studio-std-deep="330" data-minutes="120"
+                   data-mobile-price-deep="335" data-studio-price-deep="305">
+            <span class="checkbox-label"><span class="service-name">120-min Massage</span><span class="service-price">$310 BBD</span></span>
+          </label>
+        </div>
+
+        <p class="area-note">Step 2 — Style</p>
+        <div class="checkbox-grid" id="styleToggle">
+          <label class="checkbox-item">
+            <input type="radio" name="style" value="Swedish / Therapeutic Relaxation" data-style-key="swedish" checked>
+            <span class="checkbox-label">
+              <span class="service-name">Swedish / Therapeutic Relaxation</span>
+              <span class="service-desc">Lighter, flowing pressure to ease tension and calm the nervous system.</span>
+            </span>
+          </label>
+          <label class="checkbox-item">
+            <input type="radio" name="style" value="Deep Tissue" data-style-key="deep-tissue">
+            <span class="checkbox-label">
+              <span class="service-name">Deep Tissue</span>
+              <span class="service-desc">Firmer, targeted pressure for chronic tightness, muscle-specific work, or post-training recovery.</span>
+            </span>
+          </label>
+          <label class="checkbox-item">
+            <input type="radio" name="style" value="Not sure — recommend on arrival" data-style-key="swedish">
+            <span class="checkbox-label">
+              <span class="service-name">Not Sure</span>
+              <span class="service-desc">Let me assess and recommend the best approach on the day. Priced as Swedish; adjusted with you on arrival if Deep Tissue suits better.</span>
+            </span>
+          </label>
+        </div>
+
+        <p class="area-note">Step 3 — Add extra focus (optional)</p>
+        <p class="form-part-note" style="margin-top:0.6rem;">Add 15 minutes of focused work on one area.</p>
+        <div class="checkbox-grid">
+          <label class="checkbox-item">
+            <input type="checkbox" name="addon" data-duration="Add-on: Neck &amp; Shoulders (+15 min)" data-mobile-price="40" data-studio-price="40">
+            <span class="checkbox-label"><span class="service-name">Neck &amp; Shoulders (+15 min)</span><span class="service-price">$40 BBD</span></span>
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" name="addon" data-duration="Add-on: Head &amp; Face (+15 min)" data-mobile-price="40" data-studio-price="40">
+            <span class="checkbox-label"><span class="service-name">Head &amp; Face (+15 min)</span><span class="service-price">$40 BBD</span></span>
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" name="addon" data-duration="Add-on: Legs &amp; Feet (+15 min)" data-mobile-price="40" data-studio-price="40">
+            <span class="checkbox-label"><span class="service-name">Legs &amp; Feet (+15 min)</span><span class="service-price">$40 BBD</span></span>
+          </label>
+        </div>
+
+        <p class="area-note">Step 4 — Taster credit</p>
+        <div class="checkbox-grid">
+          <label class="checkbox-item">
+            <input type="checkbox" name="tasterCredit" id="tasterCredit">
+            <span class="checkbox-label"><span class="service-name">I&#39;ve had a taster in the last 30 days</span><span class="service-desc">Use my $20 credit: $20 off standard rates on a 60-minute or longer full-body massage</span></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- SIGNATURE RITUAL -->
+      <div class="form-part">
+        <p class="form-part-label">Signature Ritual</p>
+        <h3 class="form-part-title">Sleep Ritual</h3>
+        <p class="waitlist-note">
           Head, face, hands and feet in one unhurried 60-minute session. Book it on its own or alongside Part A or B.
         </p>
-<div class="checkbox-grid">
-<label class="checkbox-item">
-<input data-duration="Sleep Ritual — 60 min" data-mobile-price="190" data-studio-price="170" name="ritual" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">Sleep Ritual — 60 min</span><span class="service-price">$190 BBD</span></span>
-</label>
-</div>
-</div>
-<div class="waitlist-heading">
-<h3>Coming Soon</h3>
-</div>
-<p class="waitlist-note">
+        <div class="checkbox-grid">
+          <label class="checkbox-item">
+            <input type="checkbox" name="ritual" data-duration="Sleep Ritual — 60 min" data-mobile-price="190" data-studio-price="170">
+            <span class="checkbox-label"><span class="service-name">Sleep Ritual — 60 min</span><span class="service-price">$190 BBD</span></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="waitlist-heading">
+        <h3>Coming Soon</h3>
+      </div>
+
+      <p class="waitlist-note">
         Couples massage isn't bookable yet — I'm currently a solo practitioner. Tick a box below to join the waitlist and I'll reach out as soon as it's available.
       </p>
-<div class="checkbox-grid">
-<label class="checkbox-item waitlist">
-<input data-duration="60-min Couples Massage (waitlist)" data-mobile-price="345" data-studio-price="310" name="waitlist" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">60-min Couples Massage</span><span class="service-price">Waitlist — est. $345 BBD</span></span>
-</label>
-<label class="checkbox-item waitlist">
-<input data-duration="90-min Couples Massage (waitlist)" data-mobile-price="460" data-studio-price="410" name="waitlist" type="checkbox"/>
-<span class="checkbox-label"><span class="service-name">90-min Couples Massage</span><span class="service-price">Waitlist — est. $460 BBD</span></span>
-</label>
-</div>
-<div class="form-grid">
-<div class="form-field">
-<label for="clientName">Full Name</label>
-<input id="clientName" required="" type="text"/>
-</div>
-<div class="form-field">
-<label for="clientPhone">Phone / WhatsApp</label>
-<input id="clientPhone" required="" type="tel"/>
-</div>
-<div class="form-field">
-<label for="clientEmail">Email</label>
-<input id="clientEmail" type="email"/>
-</div>
-<div class="form-field">
-<label for="clientArea">Parish / Area (for Mobile bookings)</label>
-<input id="clientArea" placeholder="e.g. Christ Church" type="text"/>
-</div>
-<div class="form-field">
-<label for="clientDate">Preferred Date</label>
-<input id="clientDate" type="date"/>
-</div>
-<div class="form-field">
-<label for="clientTime">Preferred Time</label>
-<input id="clientTime" type="time"/>
-</div>
-<div class="form-field full">
-<label for="clientNotes">Notes (optional)</label>
-<textarea id="clientNotes" placeholder="Anything I should know — areas of focus, pressure preference, allergies..."></textarea>
-</div>
-</div>
-<div class="submit-row">
-<button class="btn-primary" id="emailRequestBtn" type="button">Send Request by Email</button>
-<button class="btn-secondary" id="whatsappRequestBtn" type="button">Send via WhatsApp</button>
-</div>
-<p class="form-note">
+
+      <div class="checkbox-grid">
+        <label class="checkbox-item waitlist">
+          <input type="checkbox" name="waitlist" data-duration="60-min Couples Massage (waitlist)" data-mobile-price="345" data-studio-price="310">
+          <span class="checkbox-label"><span class="service-name">60-min Couples Massage</span><span class="service-price">Waitlist — est. $345 BBD</span></span>
+        </label>
+
+        <label class="checkbox-item waitlist">
+          <input type="checkbox" name="waitlist" data-duration="90-min Couples Massage (waitlist)" data-mobile-price="460" data-studio-price="410">
+          <span class="checkbox-label"><span class="service-name">90-min Couples Massage</span><span class="service-price">Waitlist — est. $460 BBD</span></span>
+        </label>
+      </div>
+
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="clientName">Full Name</label>
+          <input type="text" id="clientName" required>
+        </div>
+
+        <div class="form-field">
+          <label for="clientPhone">Phone / WhatsApp</label>
+          <input type="tel" id="clientPhone" required>
+        </div>
+
+        <div class="form-field">
+          <label for="clientEmail">Email</label>
+          <input type="email" id="clientEmail">
+        </div>
+
+        <div class="form-field">
+          <label for="clientArea">Parish / Area (for Mobile bookings)</label>
+          <input type="text" id="clientArea" placeholder="e.g. Christ Church">
+        </div>
+
+        <div class="form-field">
+          <label for="clientDate">Preferred Date</label>
+          <input type="date" id="clientDate">
+        </div>
+
+        <div class="form-field">
+          <label for="clientTime">Preferred Time</label>
+          <input type="time" id="clientTime">
+        </div>
+
+        <div class="form-field full">
+          <label for="clientNotes">Notes (optional)</label>
+          <textarea id="clientNotes" placeholder="Anything I should know — areas of focus, pressure preference, allergies..."></textarea>
+        </div>
+      </div>
+
+      <div class="submit-row">
+        <button type="button" id="emailRequestBtn" class="btn-primary">Send Request by Email</button>
+        <button type="button" id="whatsappRequestBtn" class="btn-secondary">Send via WhatsApp</button>
+      </div>
+
+      <p class="form-note">
         Choosing either option opens your email or WhatsApp app with your request pre-filled, nothing is sent automatically until you press send there.
       </p>
-<p class="form-note">
+      <p class="form-note">
         Please avoid entering sensitive medical information in the notes field. By sending your request,
         you acknowledge the <a href="/privacy-policy.html">Privacy Policy</a> and
         <a href="/terms-and-conditions.html">Terms &amp; Conditions</a>.
       </p>
-</form>
-</div>
+
+    </form>
+
+  </div>
+
 </section>
+
 <!-- CONTACT / CLOSING -->
+
 <section class="closing" id="contact">
-<div class="glow glow-amber" style="top:20%; left:30%; opacity:0.7;"></div>
-<div class="section-inner" style="max-width:100%; padding-bottom:2rem;">
-<p class="closing-statement fade-up">
+
+  <div class="glow glow-amber" style="top:20%; left:30%; opacity:0.7;"></div>
+
+  <div class="section-inner" style="max-width:100%; padding-bottom:2rem;">
+
+    <p class="closing-statement fade-up">
       This isn't just massage.
-      <br/><br/>
-<em>It's restoration, at the studio or at your door.</em>
-</p>
-<div class="contact-grid fade-up">
-<div class="contact-row">
-<a class="contact-link" href="mailto:info_liminallight@proton.me">
-<span class="contact-label">Email</span>
-<span class="contact-value">info_liminallight@proton.me</span>
-</a>
-<a class="contact-link" href="tel:+12462590091">
-<span class="contact-label">Call</span>
-<span class="contact-value">+1 246 259 0091</span>
-</a>
-<a class="contact-link" href="https://wa.me/12462590091" target="_blank">
-<span class="contact-label">WhatsApp</span>
-<span class="contact-value">+1 246 259 0091</span>
-</a>
-</div>
-<div>
-<div class="social-row">
-<a aria-label="Liminal Light on Instagram" class="social-icon" href="https://www.instagram.com/liminal_light_wellness/" rel="noopener" target="_blank">IG</a>
-</div>
-<p class="social-note">@liminal_light_wellness</p>
-</div>
-</div>
-<p class="closing-brand fade-up">
+      <br><br>
+      <em>It's restoration, at the studio or at your door.</em>
+    </p>
+
+    <div class="contact-grid fade-up">
+
+      <div class="contact-row">
+        <a href="mailto:info_liminallight@proton.me" class="contact-link">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">info_liminallight@proton.me</span>
+        </a>
+
+        <a href="tel:+12462590091" class="contact-link">
+          <span class="contact-label">Call</span>
+          <span class="contact-value">+1 246 259 0091</span>
+        </a>
+
+        <a href="https://wa.me/12462590091" target="_blank" class="contact-link">
+          <span class="contact-label">WhatsApp</span>
+          <span class="contact-value">+1 246 259 0091</span>
+        </a>
+      </div>
+
+      <div>
+        <div class="social-row">
+          <a href="https://www.instagram.com/liminal_light_wellness/" target="_blank" rel="noopener" class="social-icon" aria-label="Liminal Light on Instagram">IG</a>
+        </div>
+        <p class="social-note">@liminal_light_wellness</p>
+      </div>
+
+    </div>
+
+    <p class="closing-brand fade-up">
       Liminal Light
     </p>
-<p class="closing-tagline fade-up">
+
+    <p class="closing-tagline fade-up">
       Where the crossing is the healing
     </p>
-</div>
+
+  </div>
+
 </section>
+
+
 <!-- LEGAL / BUSINESS FOOTER -->
 <footer class="legal-footer">
-<div class="legal-brand">Liminal Light</div>
-<div aria-label="Legal information" class="legal-links">
-<a href="/privacy-policy.html">Privacy Policy</a>
-<a href="/cookie-policy.html">Cookie Policy</a>
-<a href="/terms-and-conditions.html">Terms &amp; Conditions</a>
-<a href="/refund-cancellation-policy.html">Refund &amp; Cancellation Policy</a>
-<a href="/wellness-disclaimer.html">Wellness Disclaimer</a>
-<a href="/accessibility.html">Accessibility</a><a href="/business-information.html">Business Information</a><a href="#" id="manageCookiesLink">Cookie Settings</a>
-<a href="#contact">Contact</a>
-</div>
-<p class="legal-small">Liminal Light Wellness — massage and wellness services in Barbados.</p>
-<p class="legal-small">Email: <a class="cookie-link" href="mailto:info_liminallight@proton.me">info_liminallight@proton.me</a> · Phone / WhatsApp: <a class="cookie-link" href="tel:+12462590091">+1 246 259 0091</a></p>
-<p class="legal-small">© 2026 Liminal Light. All rights reserved.</p>
+  <div class="legal-brand">Liminal Light</div>
+  <div class="legal-links" aria-label="Legal information">
+    <a href="/privacy-policy.html">Privacy Policy</a>
+    <a href="/cookie-policy.html">Cookie Policy</a>
+    <a href="/terms-and-conditions.html">Terms &amp; Conditions</a>
+    <a href="/refund-cancellation-policy.html">Refund &amp; Cancellation Policy</a>
+    <a href="/wellness-disclaimer.html">Wellness Disclaimer</a>
+    <a href="/accessibility.html">Accessibility</a><a href="/business-information.html">Business Information</a><a href="#" id="manageCookiesLink">Cookie Settings</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <p class="legal-small">Liminal Light Wellness — massage and wellness services in Barbados.</p>
+  <p class="legal-small">Email: <a class="cookie-link" href="mailto:info_liminallight@proton.me">info_liminallight@proton.me</a> · Phone / WhatsApp: <a class="cookie-link" href="tel:+12462590091">+1 246 259 0091</a></p>
+  <p class="legal-small">© 2026 Liminal Light. All rights reserved.</p>
 </footer>
+
 <!-- COOKIE CONSENT -->
-<div aria-label="Cookie preferences" class="cookie-banner" id="cookieBanner" role="dialog">
-<p>
+<div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Cookie preferences">
+  <p>
     We use necessary technologies to operate this website. With your permission, we also use
     Google Analytics to understand how visitors use the site. Analytics is optional.
     <a class="cookie-link" href="/cookie-policy.html">Learn more</a>.
   </p>
-<div class="cookie-actions">
-<button id="cookieReject" type="button">Reject analytics</button>
-<button id="cookieSettings" type="button">Manage choices</button>
-<button class="accept" id="cookieAccept" type="button">Accept analytics</button>
+  <div class="cookie-actions">
+    <button type="button" id="cookieReject">Reject analytics</button>
+    <button type="button" id="cookieSettings">Manage choices</button>
+    <button type="button" class="accept" id="cookieAccept">Accept analytics</button>
+  </div>
 </div>
+
+<div id="cookieSettingsModal" class="cookie-settings" role="dialog" aria-modal="true" aria-labelledby="cookieSettingsTitle">
+  <div class="cookie-panel">
+    <h2 id="cookieSettingsTitle">Cookie settings</h2>
+    <p>Choose whether Liminal Light may use optional analytics cookies/technologies.</p>
+    <div class="cookie-choice">
+      <div><strong>Necessary</strong><br><span>Required for core site functions and your cookie choice.</span></div>
+      <strong>Always on</strong>
+    </div>
+    <div class="cookie-choice">
+      <div><strong>Analytics</strong><br><span>Google Analytics helps us understand site usage. Optional.</span></div>
+      <label><input type="checkbox" id="analyticsChoice"> Allow</label>
+    </div>
+    <div class="cookie-actions" style="margin-top:1rem;">
+      <button type="button" id="cookieSave">Save choices</button>
+      <button type="button" class="accept" id="cookieSaveAccept">Accept analytics</button>
+    </div>
+  </div>
 </div>
-<div aria-labelledby="cookieSettingsTitle" aria-modal="true" class="cookie-settings" id="cookieSettingsModal" role="dialog">
-<div class="cookie-panel">
-<h2 id="cookieSettingsTitle">Cookie settings</h2>
-<p>Choose whether Liminal Light may use optional analytics cookies/technologies.</p>
-<div class="cookie-choice">
-<div><strong>Necessary</strong><br/><span>Required for core site functions and your cookie choice.</span></div>
-<strong>Always on</strong>
-</div>
-<div class="cookie-choice">
-<div><strong>Analytics</strong><br/><span>Google Analytics helps us understand site usage. Optional.</span></div>
-<label><input id="analyticsChoice" type="checkbox"/> Allow</label>
-</div>
-<div class="cookie-actions" style="margin-top:1rem;">
-<button id="cookieSave" type="button">Save choices</button>
-<button class="accept" id="cookieSaveAccept" type="button">Accept analytics</button>
-</div>
-</div>
-</div>
+
 <script>
 
 const observer = new IntersectionObserver((entries) => {
@@ -3008,226 +3300,8 @@ if (manageCookiesLink) {
 })();
 
 </script>
+
 <script id="anywhere_book_now_script" src="https://assets.setmore.com/integration/book-now/live/v1/anywhere-book-now.js"></script>
-<script>
-/* Mood-led discovery: selected feelings connect visitors with the existing three wellness pillars. */
-(function () {
-  const buttons = Array.from(document.querySelectorAll('.mood-option'));
-  const results = document.getElementById('moodResults');
-  if (!buttons.length || !results) return;
-
-  const pillars = {
-    sleep: { title: 'Restorative Sleep', description: 'For tiredness, exhaustion, restlessness and difficulty switching off. Explore relaxation-focused massage and support for winding down.', href: '#pillar-sleep' },
-    hormones: { title: "Hormonal Wellbeing", description: 'For times when energy, mood, sleep or your sense of balance feels different. Explore supportive massage and space to unwind through change.', href: '#pillar-hormones' },
-    recovery: { title: 'Workout & Active Recovery', description: 'For soreness, muscle tension and the physical demands of training or busy days. Explore targeted therapeutic and deep tissue massage.', href: '#pillar-recovery' }
-  };
-  const moodMap = {
-    tired: ['sleep'],
-    exhausted: ['sleep', 'recovery'],
-    drained: ['sleep', 'hormones'],
-    overwhelmed: ['sleep', 'hormones'],
-    restless: ['sleep', 'hormones'],
-    tense: ['sleep', 'recovery'],
-    sore: ['recovery'],
-    sluggish: ['hormones', 'recovery'],
-    unbalanced: ['hormones', 'sleep']
-  };
-
-  function render() {
-    const selected = buttons.filter(button => button.getAttribute('aria-pressed') === 'true');
-    if (!selected.length) {
-      results.innerHTML = '<p class="mood-result-placeholder">Your suggested wellness paths will appear here.</p>';
-      return;
-    }
-    const matched = new Set();
-    selected.forEach(button => (moodMap[button.dataset.mood] || []).forEach(key => matched.add(key)));
-    const order = ['sleep', 'hormones', 'recovery'];
-    const cards = order.filter(key => matched.has(key)).map(key => {
-      const item = pillars[key];
-      return `<article class="mood-result-card"><h3>${item.title}</h3><p>${item.description}</p><a href="${item.href}">Explore this path <span aria-hidden="true">→</span></a></article>`;
-    }).join('');
-    results.innerHTML = `<p class="mood-results-heading">Your suggested wellness paths</p><div class="mood-result-grid">${cards}</div><p class="mood-disclaimer">These suggestions are a starting point, not a diagnosis. You can explore more than one path, and every massage is discussed and tailored to your needs.</p>`;
-  }
-
-  buttons.forEach(button => button.addEventListener('click', () => {
-    const active = button.getAttribute('aria-pressed') === 'true';
-    button.setAttribute('aria-pressed', String(!active));
-    render();
-  }));
-})();
-</script>
-
-<style>
-/* BOOK-LIKE OPENING JOURNEY */
-html { scroll-behavior: auto; }
-body.journey-active { overflow: hidden; }
-#journey-book { position: relative; min-height: 100svh; background: var(--shadow); }
-.journey-page { display: none; min-height: 100svh; height: 100svh; overflow-y: auto; position: relative; }
-.journey-page.is-current { display: flex; flex-direction: column; animation: pageReveal .55s ease both; }
-@keyframes pageReveal { from { opacity: .25; transform: translateX(16px); } to { opacity: 1; transform: translateX(0); } }
-#hero-page .opening { min-height: 100svh; height: 100%; }
-#hero-page .opening-text { max-width: 850px; padding: 2rem 1.25rem; }
-#hero-page .brand-name { font-size: clamp(4rem, 10vw, 8.5rem); }
-#hero-page .opening-mission { max-width: 560px; }
-#hero-page .opening-cta { margin-top: 2.3rem; }
-#hero-page .journey-next { font-family: 'Jost',sans-serif; cursor: pointer; }
-#mood-page { justify-content: center; }
-#mood-page .mood-discovery { min-height: 100%; display: flex; align-items: center; justify-content: center; padding: 7rem 2rem 5rem; }
-#mood-page .mood-inner { width: 100%; }
-#mood-page .section-heading { font-size: clamp(3rem, 6vw, 5.2rem); }
-#mood-page .mood-options { max-width: 790px; gap: 1rem; }
-#mood-page .mood-option { min-width: 0; padding: 1.15rem 1.25rem; font-size: .9rem; }
-.journey-controls { display: flex; align-items: center; justify-content: center; gap: 2rem; flex-wrap: wrap; margin: 2.6rem auto 0; }
-.journey-text-button { border: 0; background: none; color: var(--stone); font: 300 .75rem 'Jost',sans-serif; letter-spacing: .16em; text-transform: uppercase; cursor: pointer; padding: .9rem; }
-.journey-text-button:hover { color: var(--light-gold); }
-#show-paths:disabled { opacity: .35; cursor: not-allowed; }
-#paths-page { justify-content: center; padding: 7rem 2rem 4rem; background: radial-gradient(ellipse at 50% 0%, rgba(106,74,51,.28), transparent 55%), #211711; }
-.paths-page-inner { width: min(100%, 1050px); margin: auto; text-align: center; }
-.paths-page-inner .section-heading { margin-bottom: 1rem; }
-#paths-page .mood-results { margin-top: 2rem; }
-#paths-page .mood-result-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
-#paths-page .journey-controls { margin-top: 2.5rem; }
-.journey-progress { position: absolute; top: 6.4rem; left: 50%; transform: translateX(-50%); z-index: 5; display: flex; align-items: center; gap: .55rem; }
-.journey-progress span { display: block; width: 28px; height: 2px; background: rgba(221,209,194,.25); transition: background .3s ease; }
-.journey-progress span.active { background: var(--light-gold); }
-.journey-page .opening { padding-top: 5rem; }
-@media (max-width:700px) {
- #mood-page .mood-discovery { padding: 7rem 1.1rem 3rem; }
- #mood-page .mood-options { grid-template-columns: repeat(2,minmax(0,1fr)); }
- #mood-page .mood-option { min-width: 0; }
- #paths-page { padding: 7rem 1.1rem 3rem; }
- #paths-page .mood-result-grid { grid-template-columns: 1fr; }
- .journey-controls { gap: .75rem; flex-direction: column; }
- .journey-progress { top: 5.5rem; }
-}
-@media (prefers-reduced-motion: reduce) { .journey-page.is-current { animation: none; } }
-
-/* SUNRISE & SUNSET: sensory treatment themes, not additional wellness pillars */
-.daily-rhythm { width: min(100%,900px); margin: 4.2rem auto 0; padding-top: 2.8rem; border-top: 1px solid rgba(212,168,67,.2); }
-.rhythm-heading-wrap { max-width: 650px; margin: 0 auto 1.8rem; text-align: center; }
-.rhythm-heading-wrap .section-heading { font-size: clamp(2.4rem,5vw,3.8rem); margin: .5rem 0; }
-.rhythm-intro { color: var(--stone); font-size: .88rem; line-height: 1.8; }
-.rhythm-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
-.rhythm-card { min-height: 260px; display: flex; flex-direction: column; align-items: flex-start; text-align: left; padding: 1.7rem; border: 1px solid rgba(221,209,194,.22); color: var(--warm-white); cursor: pointer; position: relative; overflow: hidden; transition: transform .35s ease,border-color .35s ease,box-shadow .35s ease; }
-.rhythm-card::before { content: ''; position: absolute; width: 210px; height: 210px; border-radius: 50%; right: -55px; top: -85px; opacity: .7; transition: transform .5s ease; }
-.rhythm-card:hover { transform: translateY(-5px); }
-.rhythm-card:hover::before { transform: scale(1.18); }
-.sunrise-card { background: linear-gradient(135deg,rgba(190,139,66,.23),rgba(44,31,22,.96) 70%); }
-.sunrise-card::before { background: radial-gradient(circle,rgba(239,191,107,.42),rgba(239,191,107,0) 68%); }
-.sunset-card { background: linear-gradient(135deg,rgba(111,91,105,.26),rgba(38,27,27,.98) 70%); }
-.sunset-card::before { background: radial-gradient(circle,rgba(185,151,169,.35),rgba(185,151,169,0) 68%); }
-.rhythm-card[aria-pressed="true"] { border-color: var(--light-gold); box-shadow: inset 0 0 0 1px rgba(232,196,104,.2),0 12px 32px rgba(0,0,0,.2); }
-.rhythm-kicker,.rhythm-scent,.rhythm-description,.rhythm-action,.rhythm-name { position: relative; z-index: 1; }
-.rhythm-kicker { color: var(--stone); text-transform: uppercase; font-size: .62rem; letter-spacing: .18em; }
-.rhythm-name { font: 400 2.5rem 'Cormorant Garamond',serif; margin: .55rem 0 .1rem; }
-.rhythm-scent { color: var(--light-gold); font-size: .76rem; letter-spacing: .12em; }
-.rhythm-description { max-width: 330px; color: rgba(245,238,230,.76); font-size: .8rem; line-height: 1.75; margin: .9rem 0 1.2rem; }
-.rhythm-action { margin-top: auto; color: var(--light-gold); font-size: .65rem; letter-spacing: .17em; text-transform: uppercase; }
-.rhythm-selection { text-align: center; color: rgba(221,209,194,.68); font-size: .72rem; margin: 1.1rem auto 0; line-height: 1.7; }
-@media(max-width:700px) { .rhythm-grid { grid-template-columns: 1fr; } .rhythm-card { min-height: 225px; } .daily-rhythm { margin-top: 3rem; } }
-</style>
-<script>
-/* The opening journey behaves like turning through the first pages of a book. */
-(function () {
-  const body = document.body;
-  const hero = document.getElementById('top');
-  const mood = document.getElementById('mood-discovery');
-  const testimonials = document.getElementById('testimonials');
-  if (!hero || !mood || document.getElementById('journey-book')) return;
-
-  const book = document.createElement('div');
-  book.id = 'journey-book';
-  const heroPage = document.createElement('div'); heroPage.className = 'journey-page is-current'; heroPage.id = 'hero-page';
-  const moodPage = document.createElement('div'); moodPage.className = 'journey-page'; moodPage.id = 'mood-page';
-  const pathsPage = document.createElement('div'); pathsPage.className = 'journey-page'; pathsPage.id = 'paths-page';
-  const progress = document.createElement('div'); progress.className = 'journey-progress'; progress.setAttribute('aria-label','Your journey progress');
-  progress.innerHTML = '<span class="active"></span><span></span><span></span>';
-  const pathsInner = document.createElement('div'); pathsInner.className = 'paths-page-inner';
-  pathsInner.innerHTML = '<p class="section-label">Your next step</p><h2 class="section-heading">Your suggested<br><em>wellness paths.</em></h2><p class="mood-intro">Based on how you are feeling, these are the areas of support you may wish to explore.</p>';
-  const results = document.getElementById('moodResults');
-  const pathControls = document.createElement('div'); pathControls.className = 'journey-controls';
-  pathControls.innerHTML = '<button class="journey-text-button journey-back" type="button" data-go="mood-page">← Change my selection</button><a class="enter-button" href="#motivations">Explore all wellness paths ↓</a>';
-  if (results) pathsInner.appendChild(results);
-
-  const rhythm = document.createElement('section');
-  rhythm.className = 'daily-rhythm';
-  rhythm.setAttribute('aria-labelledby', 'rhythm-heading');
-  rhythm.innerHTML = `
-    <div class="rhythm-heading-wrap">
-      <p class="section-label">A ritual for your rhythm</p>
-      <h2 class="section-heading" id="rhythm-heading">Choose your <em>time of day.</em></h2>
-      <p class="rhythm-intro">Alongside your wellness path, explore the Liminal Light Sunrise and Sunset experiences. A sensory touch to complement how you want to feel.</p>
-    </div>
-    <div class="rhythm-grid">
-      <button class="rhythm-card sunrise-card" type="button" aria-pressed="false" data-rhythm="sunrise">
-        <span class="rhythm-kicker">For the beginning of the day</span><span class="rhythm-name">Sunrise</span>
-        <span class="rhythm-scent">Lemon &amp; Eucalyptus</span>
-        <span class="rhythm-description">A fresh, invigorating aromatic experience designed to bring a sense of clarity and lift to your day.</span>
-        <span class="rhythm-action">Explore Sunrise <span aria-hidden="true">↗</span></span>
-      </button>
-      <button class="rhythm-card sunset-card" type="button" aria-pressed="false" data-rhythm="sunset">
-        <span class="rhythm-kicker">For the close of the day</span><span class="rhythm-name">Sunset</span>
-        <span class="rhythm-scent">Lavender &amp; Sandalwood</span>
-        <span class="rhythm-description">A soft, calming aromatic experience to help create space to slow down, unwind and settle.</span>
-        <span class="rhythm-action">Explore Sunset <span aria-hidden="true">↗</span></span>
-      </button>
-    </div>
-    <p class="rhythm-selection" aria-live="polite">You can choose a Sunrise or Sunset experience when arranging your treatment.</p>
-  `;
-  pathsInner.appendChild(rhythm);
-  pathsInner.appendChild(pathControls);
-  pathsPage.appendChild(pathsInner);
-
-  rhythm.querySelectorAll('.rhythm-card').forEach(card => {
-    card.addEventListener('click', () => {
-      const wasSelected = card.getAttribute('aria-pressed') === 'true';
-      rhythm.querySelectorAll('.rhythm-card').forEach(item => item.setAttribute('aria-pressed', 'false'));
-      card.setAttribute('aria-pressed', String(!wasSelected));
-      const note = rhythm.querySelector('.rhythm-selection');
-      note.textContent = wasSelected
-        ? 'You can choose a Sunrise or Sunset experience when arranging your treatment.'
-        : `${card.dataset.rhythm === 'sunrise' ? 'Sunrise, with lemon and eucalyptus' : 'Sunset, with lavender and sandalwood'} selected. Mention your preference when arranging your treatment.`;
-    });
-  });
-  hero.parentNode.insertBefore(book, hero);
-  heroPage.appendChild(progress.cloneNode(true));
-  heroPage.appendChild(hero);
-  moodPage.appendChild(progress.cloneNode(true));
-  moodPage.appendChild(mood);
-  pathsPage.insertBefore(progress.cloneNode(true), pathsPage.firstChild);
-  book.append(heroPage, moodPage, pathsPage);
-
-  const pages = [heroPage, moodPage, pathsPage];
-  function show(id) {
-    pages.forEach((page, i) => {
-      const active = page.id === id;
-      page.classList.toggle('is-current', active);
-      page.setAttribute('aria-hidden', String(!active));
-      page.querySelectorAll('.journey-progress span').forEach((dot, index) => dot.classList.toggle('active', index <= i && active));
-    });
-    body.classList.toggle('journey-active', id !== '');
-    if (id === 'hero-page') heroPage.scrollTop = 0;
-    if (id === 'mood-page') moodPage.scrollTop = 0;
-    if (id === 'paths-page') pathsPage.scrollTop = 0;
-    history.replaceState(null, '', id === 'hero-page' ? '#top' : id === 'mood-page' ? '#mood-discovery' : '#suggested-paths');
-  }
-  document.querySelectorAll('[data-go]').forEach(btn => btn.addEventListener('click', () => show(btn.dataset.go)));
-  const showPaths = document.getElementById('show-paths');
-  const moodButtons = Array.from(document.querySelectorAll('.mood-option'));
-  function updateNext() { if (showPaths) showPaths.disabled = !moodButtons.some(b => b.getAttribute('aria-pressed') === 'true'); }
-  moodButtons.forEach(b => b.addEventListener('click', updateNext));
-  if (showPaths) showPaths.addEventListener('click', () => { updateNext(); if (!showPaths.disabled) show('paths-page'); });
-  document.addEventListener('click', event => {
-    const link = event.target.closest('a[href^="#"]');
-    if (link && (link.closest('#paths-page') || ['#motivations','#services','#booking','#closing','#philosophy'].includes(link.getAttribute('href')))) body.classList.remove('journey-active');
-  });
-  const navLinks = document.querySelectorAll('.nav a[href^="#"]');
-  navLinks.forEach(a => a.addEventListener('click', () => { body.classList.remove('journey-active'); }));
-  body.classList.add('journey-active');
-  if (location.hash === '#mood-discovery') show('mood-page');
-  else show('hero-page');
-})();
-</script>
 
 </body>
 </html>
